@@ -1,0 +1,237 @@
+[
+ {
+  "id": "quiz-1",
+  "title": "Arabic Foundations Quiz",
+  "worldId": "world-1",
+  "requires": [
+   "lesson-001",
+   "lesson-002",
+   "lesson-003"
+  ],
+  "questionIds": [
+   "q001-2",
+   "q001-4",
+   "q001-6",
+   "q001-7",
+   "q002-2",
+   "q002-4",
+   "q002-6",
+   "q002-7"
+  ],
+  "minScore": 60,
+  "xp": 30
+ },
+ {
+  "id": "quiz-2",
+  "title": "First Words Quiz",
+  "worldId": "world-2",
+  "requires": [
+   "lesson-004",
+   "lesson-005",
+   "lesson-006",
+   "lesson-007"
+  ],
+  "questionIds": [
+   "q004-2",
+   "q004-4",
+   "q004-6",
+   "q004-7",
+   "q005-2",
+   "q005-4",
+   "q005-6",
+   "q005-7"
+  ],
+  "minScore": 60,
+  "xp": 30
+ },
+ {
+  "id": "quiz-3",
+  "title": "Everyday Life Quiz",
+  "worldId": "world-3",
+  "requires": [
+   "lesson-008",
+   "lesson-009",
+   "lesson-010",
+   "lesson-011"
+  ],
+  "questionIds": [
+   "q008-2",
+   "q008-4",
+   "q008-6",
+   "q008-7",
+   "q009-2",
+   "q009-4",
+   "q009-6",
+   "q009-7"
+  ],
+  "minScore": 60,
+  "xp": 30
+ },
+ {
+  "id": "quiz-4",
+  "title": "Around the City Quiz",
+  "worldId": "world-4",
+  "requires": [
+   "lesson-012",
+   "lesson-013",
+   "lesson-014",
+   "lesson-015"
+  ],
+  "questionIds": [
+   "q012-2",
+   "q012-4",
+   "q012-6",
+   "q012-7",
+   "q013-2",
+   "q013-4",
+   "q013-6",
+   "q013-7"
+  ],
+  "minScore": 60,
+  "xp": 30
+ },
+ {
+  "id": "quiz-5",
+  "title": "Conversations Quiz",
+  "worldId": "world-5",
+  "requires": [
+   "lesson-016"
+  ],
+  "questionIds": [
+   "q016-2",
+   "q016-4",
+   "q016-6",
+   "q016-7"
+  ],
+  "minScore": 60,
+  "xp": 30
+ },
+ {
+  "id": "quiz-6",
+  "title": "Arabic Mastery Quiz",
+  "worldId": "world-6",
+  "requires": [
+   "lesson-017",
+   "lesson-018"
+  ],
+  "questionIds": [
+   "q017-2",
+   "q017-4",
+   "q017-6",
+   "q017-7",
+   "q018-2",
+   "q018-4",
+   "q018-6",
+   "q018-7"
+  ],
+  "minScore": 60,
+  "xp": 30
+ },
+ {
+  "id": "quiz-7",
+  "title": "Beginner Review",
+  "worldId": null,
+  "requires": [
+   "lesson-001",
+   "lesson-002",
+   "lesson-003",
+   "lesson-004",
+   "lesson-005",
+   "lesson-006",
+   "lesson-007"
+  ],
+  "questionIds": [
+   "q002-6",
+   "q006-6",
+   "q007-6",
+   "q004-6",
+   "q005-6",
+   "q003-1",
+   "q007-1",
+   "q005-1",
+   "q001-6",
+   "q001-1"
+  ],
+  "minScore": 60,
+  "xp": 40
+ },
+ {
+  "id": "quiz-8",
+  "title": "Intermediate Review",
+  "worldId": null,
+  "requires": [
+   "lesson-008",
+   "lesson-009",
+   "lesson-010",
+   "lesson-011",
+   "lesson-012",
+   "lesson-013",
+   "lesson-014",
+   "lesson-015"
+  ],
+  "questionIds": [
+   "q015-1",
+   "q013-1",
+   "q012-1",
+   "q015-6",
+   "q012-6",
+   "q010-1",
+   "q014-6",
+   "q013-6",
+   "q014-1",
+   "q008-6"
+  ],
+  "minScore": 60,
+  "xp": 40
+ },
+ {
+  "id": "quiz-9",
+  "title": "Advanced Review",
+  "worldId": null,
+  "requires": [
+   "lesson-016",
+   "lesson-017",
+   "lesson-018"
+  ],
+  "questionIds": [
+   "q018-6",
+   "q016-1",
+   "q016-6",
+   "q017-1",
+   "q018-1",
+   "q017-6"
+  ],
+  "minScore": 60,
+  "xp": 40
+ },
+ {
+  "id": "quiz-10",
+  "title": "Mixed Challenge",
+  "worldId": null,
+  "requires": [
+   "lesson-001",
+   "lesson-002",
+   "lesson-003",
+   "lesson-004",
+   "lesson-005",
+   "lesson-006",
+   "lesson-007",
+   "lesson-008",
+   "lesson-009"
+  ],
+  "questionIds": [
+   "q005-3",
+   "q004-2",
+   "q002-6",
+   "q001-7",
+   "q003-8",
+   "q006-5",
+   "q004-8",
+   "q001-2",
+   "q003-1",
+   "q008-6"
+  ],
+  "minScore": 60,
+  "xp": 50
+ }
+]

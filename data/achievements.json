@@ -1,0 +1,146 @@
+[
+ {
+  "id": "first-steps",
+  "name": "First Steps",
+  "icon": "👣",
+  "description": "Complete your first lesson.",
+  "requirement": "Complete your first lesson.",
+  "metric": "lessons",
+  "target": 1
+ },
+ {
+  "id": "alphabet-explorer",
+  "name": "Alphabet Explorer",
+  "icon": "🔤",
+  "description": "Complete 3 lessons.",
+  "requirement": "Complete 3 lessons.",
+  "metric": "lessons",
+  "target": 3
+ },
+ {
+  "id": "word-collector",
+  "name": "Word Collector",
+  "icon": "🧺",
+  "description": "Learn 20 words.",
+  "requirement": "Learn 20 words.",
+  "metric": "words",
+  "target": 20
+ },
+ {
+  "id": "perfect-quiz",
+  "name": "Perfect Quiz",
+  "icon": "💯",
+  "description": "Score 100% on a lesson or quiz.",
+  "requirement": "Score 100% on a lesson or quiz.",
+  "metric": "perfect",
+  "target": 1
+ },
+ {
+  "id": "three-day-streak",
+  "name": "Three-Day Streak",
+  "icon": "🔥",
+  "description": "Learn 3 days in a row.",
+  "requirement": "Learn 3 days in a row.",
+  "metric": "streak",
+  "target": 3
+ },
+ {
+  "id": "seven-day-streak",
+  "name": "Week Warrior",
+  "icon": "⚡",
+  "description": "Learn 7 days in a row.",
+  "requirement": "Learn 7 days in a row.",
+  "metric": "streak",
+  "target": 7
+ },
+ {
+  "id": "learning-champion",
+  "name": "Learning Champion",
+  "icon": "🏆",
+  "description": "Earn 1000 XP.",
+  "requirement": "Earn 1000 XP.",
+  "metric": "xp",
+  "target": 1000
+ },
+ {
+  "id": "arabic-explorer",
+  "name": "Arabic Explorer",
+  "icon": "🧭",
+  "description": "Complete 3 worlds.",
+  "requirement": "Complete 3 worlds.",
+  "metric": "worlds",
+  "target": 3
+ },
+ {
+  "id": "grammar-master",
+  "name": "Grammar Master",
+  "icon": "🎓",
+  "description": "Complete all 6 worlds.",
+  "requirement": "Complete all 6 worlds.",
+  "metric": "worlds",
+  "target": 6
+ },
+ {
+  "id": "xp-100",
+  "name": "Rising Star",
+  "icon": "⭐",
+  "description": "Earn 100 XP.",
+  "requirement": "Earn 100 XP.",
+  "metric": "xp",
+  "target": 100
+ },
+ {
+  "id": "xp-500",
+  "name": "Bright Mind",
+  "icon": "💡",
+  "description": "Earn 500 XP.",
+  "requirement": "Earn 500 XP.",
+  "metric": "xp",
+  "target": 500
+ },
+ {
+  "id": "word-hoarder",
+  "name": "Word Hoarder",
+  "icon": "📚",
+  "description": "Learn 50 words.",
+  "requirement": "Learn 50 words.",
+  "metric": "words",
+  "target": 50
+ },
+ {
+  "id": "lesson-10",
+  "name": "Dedicated Learner",
+  "icon": "📘",
+  "description": "Complete 10 lessons.",
+  "requirement": "Complete 10 lessons.",
+  "metric": "lessons",
+  "target": 10
+ },
+ {
+  "id": "game-player",
+  "name": "Game On",
+  "icon": "🎮",
+  "description": "Finish your first game.",
+  "requirement": "Finish your first game.",
+  "metric": "games",
+  "target": 1
+ },
+ {
+  "id": "game-master",
+  "name": "Game Master",
+  "icon": "🕹️",
+  "description": "Finish all 6 games.",
+  "requirement": "Finish all 6 games.",
+  "metric": "games",
+  "target": 6
+ },
+ {
+  "id": "favorites",
+  "name": "Favorite Finder",
+  "icon": "❤️",
+  "description": "Save 5 favorite words.",
+  "requirement": "Save 5 favorite words.",
+  "metric": "favs",
+  "target": 5
+ }
+]

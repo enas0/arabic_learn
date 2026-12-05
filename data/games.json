@@ -1,0 +1,69 @@
+[
+ {
+  "id": "word-match",
+  "name": "Word Match",
+  "type": "word-match",
+  "description": "Match Arabic words with their English meanings.",
+  "instructions": "Tap an Arabic word, then tap its English meaning. Match all four pairs on each board.",
+  "difficulty": "Easy",
+  "minutes": 3,
+  "xp": 20,
+  "rounds": 3
+ },
+ {
+  "id": "letter-builder",
+  "name": "Letter Builder",
+  "type": "letter-builder",
+  "description": "Arrange letters to build the correct word.",
+  "instructions": "Tap the letters in the right order to spell the word shown in English.",
+  "difficulty": "Medium",
+  "minutes": 4,
+  "xp": 25,
+  "rounds": 6
+ },
+ {
+  "id": "picture-quiz",
+  "name": "Picture Quiz",
+  "type": "picture-quiz",
+  "description": "Choose the picture that matches the Arabic word.",
+  "instructions": "Read the Arabic word and tap the matching picture.",
+  "difficulty": "Easy",
+  "minutes": 3,
+  "xp": 20,
+  "rounds": 8
+ },
+ {
+  "id": "sentence-builder",
+  "name": "Sentence Builder",
+  "type": "sentence-builder",
+  "description": "Arrange words into a correct Arabic sentence.",
+  "instructions": "Tap the words in the right order. Arabic reads from right to left.",
+  "difficulty": "Hard",
+  "minutes": 5,
+  "xp": 30,
+  "rounds": 5
+ },
+ {
+  "id": "listening-challenge",
+  "name": "Listening Challenge",
+  "type": "listening",
+  "description": "Listen to a word and choose what you heard.",
+  "instructions": "Press play to hear the word, then choose its English meaning. Needs a browser with Arabic speech support.",
+  "difficulty": "Medium",
+  "minutes": 4,
+  "xp": 25,
+  "rounds": 8
+ },
+ {
+  "id": "quick-quiz",
+  "name": "Quick Quiz",
+  "type": "quick-quiz",
+  "description": "Answer as many questions as you can before time runs out.",
+  "instructions": "You have 60 seconds. Answer quickly and accurately.",
+  "difficulty": "Medium",
+  "minutes": 2,
+  "xp": 30,
+  "rounds": 15,
+  "seconds": 60
+ }
+]

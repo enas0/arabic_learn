@@ -1,0 +1,92 @@
+{
+ "thresholds": {
+  "intermediate": 4,
+  "advanced": 6
+ },
+ "questions": [
+  {
+   "id": "p1",
+   "skill": "letters",
+   "question": "Which letter is Alif?",
+   "arabicText": "أ",
+   "options": [
+    "أ",
+    "ب",
+    "ت",
+    "ث"
+   ],
+   "correctAnswer": "أ",
+   "explanation": "Alif (أ) is the first letter of the alphabet."
+  },
+  {
+   "id": "p2",
+   "skill": "vocabulary",
+   "question": "What does كِتَاب mean?",
+   "arabicText": null,
+   "options": [
+    "Door",
+    "Book",
+    "Water",
+    "Sun"
+   ],
+   "correctAnswer": "Book",
+   "explanation": "كِتَاب means Book."
+  },
+  {
+   "id": "p3",
+   "skill": "expressions",
+   "question": "What does شُكْرًا mean?",
+   "arabicText": null,
+   "options": [
+    "Hello",
+    "Goodbye",
+    "Thank you",
+    "Please"
+   ],
+   "correctAnswer": "Thank you",
+   "explanation": "شُكْرًا means Thank you."
+  },
+  {
+   "id": "p4",
+   "skill": "expressions",
+   "question": "How do you say “Good morning”?",
+   "arabicText": null,
+   "options": [
+    "صَبَاحُ الخَيْر",
+    "مَعَ السَّلَامَة",
+    "شُكْرًا",
+    "عَفْوًا"
+   ],
+   "correctAnswer": "صَبَاحُ الخَيْر",
+   "explanation": "صَبَاحُ الخَيْر means Good morning."
+  },
+  {
+   "id": "p5",
+   "skill": "sentences",
+   "question": "What does أَنَا طَالِبٌ mean?",
+   "arabicText": "أَنَا طَالِبٌ",
+   "options": [
+    "I am a teacher",
+    "He is a student",
+    "I am a student",
+    "We are students"
+   ],
+   "correctAnswer": "I am a student",
+   "explanation": "أَنَا is “I” and طَالِب is “student”."
+  },
+  {
+   "id": "p6",
+   "skill": "sentences",
+   "question": "What does this sentence mean?",
+   "arabicText": "ذَهَبَ أَبِي إِلَى العَمَلِ أَمْسِ",
+   "options": [
+    "My father goes to work every day",
+    "My father went to work yesterday",
+    "My father will go to work tomorrow",
+    "My father ate at work yesterday"
+   ],
+   "correctAnswer": "My father went to work yesterday",
+   "explanation": "ذَهَبَ is past tense and أَمْسِ means yesterday."
+  }
+ ]
+}

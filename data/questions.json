@@ -1,0 +1,2450 @@
+[
+ {
+  "id": "q001-1",
+  "lessonId": "lesson-001",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does أَلِف mean?",
+  "arabicText": "أَلِف",
+  "options": [
+   "Thaa (the letter Th)",
+   "Alif (the letter A)",
+   "Taa (the letter T)",
+   "Baa (the letter B)"
+  ],
+  "correctAnswer": "Alif (the letter A)",
+  "explanation": "أَلِف (alif) means “Alif (the letter A)”.",
+  "points": 10
+ },
+ {
+  "id": "q001-2",
+  "lessonId": "lesson-001",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does بَاء mean?",
+  "arabicText": "بَاء",
+  "options": [
+   "Thaa (the letter Th)",
+   "Baa (the letter B)",
+   "Alif (the letter A)",
+   "Taa (the letter T)"
+  ],
+  "correctAnswer": "Baa (the letter B)",
+  "explanation": "بَاء (baa) means “Baa (the letter B)”.",
+  "points": 10
+ },
+ {
+  "id": "q001-3",
+  "lessonId": "lesson-001",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does تَاء mean?",
+  "arabicText": "تَاء",
+  "options": [
+   "Alif (the letter A)",
+   "Taa (the letter T)",
+   "Baa (the letter B)",
+   "Thaa (the letter Th)"
+  ],
+  "correctAnswer": "Taa (the letter T)",
+  "explanation": "تَاء (taa) means “Taa (the letter T)”.",
+  "points": 10
+ },
+ {
+  "id": "q001-4",
+  "lessonId": "lesson-001",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does ثَاء mean?",
+  "arabicText": "ثَاء",
+  "options": [
+   "Taa (the letter T)",
+   "Thaa (the letter Th)",
+   "Alif (the letter A)",
+   "Baa (the letter B)"
+  ],
+  "correctAnswer": "Thaa (the letter Th)",
+  "explanation": "ثَاء (thaa) means “Thaa (the letter Th)”.",
+  "points": 10
+ },
+ {
+  "id": "q001-5",
+  "lessonId": "lesson-001",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Alif (the letter A)”?",
+  "arabicText": null,
+  "options": [
+   "ثَاء",
+   "تَاء",
+   "بَاء",
+   "أَلِف"
+  ],
+  "correctAnswer": "أَلِف",
+  "explanation": "“Alif (the letter A)” is أَلِف (alif).",
+  "points": 10
+ },
+ {
+  "id": "q001-6",
+  "lessonId": "lesson-001",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Baa (the letter B)”?",
+  "arabicText": null,
+  "options": [
+   "ثَاء",
+   "بَاء",
+   "تَاء",
+   "أَلِف"
+  ],
+  "correctAnswer": "بَاء",
+  "explanation": "“Baa (the letter B)” is بَاء (baa).",
+  "points": 10
+ },
+ {
+  "id": "q001-7",
+  "lessonId": "lesson-001",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Taa (the letter T)”?",
+  "arabicText": null,
+  "options": [
+   "بَاء",
+   "أَلِف",
+   "ثَاء",
+   "تَاء"
+  ],
+  "correctAnswer": "تَاء",
+  "explanation": "“Taa (the letter T)” is تَاء (taa).",
+  "points": 10
+ },
+ {
+  "id": "q001-8",
+  "lessonId": "lesson-001",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Thaa (the letter Th)”?",
+  "arabicText": null,
+  "options": [
+   "تَاء",
+   "ثَاء",
+   "بَاء",
+   "أَلِف"
+  ],
+  "correctAnswer": "ثَاء",
+  "explanation": "“Thaa (the letter Th)” is ثَاء (thaa).",
+  "points": 10
+ },
+ {
+  "id": "q002-1",
+  "lessonId": "lesson-002",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does بَاب mean?",
+  "arabicText": "بَاب",
+  "options": [
+   "Dates",
+   "Camel",
+   "Garment",
+   "Door"
+  ],
+  "correctAnswer": "Door",
+  "explanation": "بَاب (baab) means “Door”.",
+  "points": 10
+ },
+ {
+  "id": "q002-2",
+  "lessonId": "lesson-002",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does تَمْر mean?",
+  "arabicText": "تَمْر",
+  "options": [
+   "Garment",
+   "Dates",
+   "Door",
+   "Camel"
+  ],
+  "correctAnswer": "Dates",
+  "explanation": "تَمْر (tamr) means “Dates”.",
+  "points": 10
+ },
+ {
+  "id": "q002-3",
+  "lessonId": "lesson-002",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does جَمَل mean?",
+  "arabicText": "جَمَل",
+  "options": [
+   "Dates",
+   "Door",
+   "Garment",
+   "Camel"
+  ],
+  "correctAnswer": "Camel",
+  "explanation": "جَمَل (jamal) means “Camel”.",
+  "points": 10
+ },
+ {
+  "id": "q002-4",
+  "lessonId": "lesson-002",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does ثَوْب mean?",
+  "arabicText": "ثَوْب",
+  "options": [
+   "Dates",
+   "Garment",
+   "Camel",
+   "Door"
+  ],
+  "correctAnswer": "Garment",
+  "explanation": "ثَوْب (thawb) means “Garment”.",
+  "points": 10
+ },
+ {
+  "id": "q002-5",
+  "lessonId": "lesson-002",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Door”?",
+  "arabicText": null,
+  "options": [
+   "بَاب",
+   "تَمْر",
+   "جَمَل",
+   "ثَوْب"
+  ],
+  "correctAnswer": "بَاب",
+  "explanation": "“Door” is بَاب (baab).",
+  "points": 10
+ },
+ {
+  "id": "q002-6",
+  "lessonId": "lesson-002",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Dates”?",
+  "arabicText": null,
+  "options": [
+   "بَاب",
+   "تَمْر",
+   "ثَوْب",
+   "جَمَل"
+  ],
+  "correctAnswer": "تَمْر",
+  "explanation": "“Dates” is تَمْر (tamr).",
+  "points": 10
+ },
+ {
+  "id": "q002-7",
+  "lessonId": "lesson-002",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Camel”?",
+  "arabicText": null,
+  "options": [
+   "تَمْر",
+   "ثَوْب",
+   "بَاب",
+   "جَمَل"
+  ],
+  "correctAnswer": "جَمَل",
+  "explanation": "“Camel” is جَمَل (jamal).",
+  "points": 10
+ },
+ {
+  "id": "q002-8",
+  "lessonId": "lesson-002",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Garment”?",
+  "arabicText": null,
+  "options": [
+   "بَاب",
+   "ثَوْب",
+   "تَمْر",
+   "جَمَل"
+  ],
+  "correctAnswer": "ثَوْب",
+  "explanation": "“Garment” is ثَوْب (thawb).",
+  "points": 10
+ },
+ {
+  "id": "q003-1",
+  "lessonId": "lesson-003",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does كِتَاب mean?",
+  "arabicText": "كِتَاب",
+  "options": [
+   "Sun",
+   "Book",
+   "Water",
+   "Pen"
+  ],
+  "correctAnswer": "Book",
+  "explanation": "كِتَاب (kitaab) means “Book”.",
+  "points": 10
+ },
+ {
+  "id": "q003-2",
+  "lessonId": "lesson-003",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does قَلَم mean?",
+  "arabicText": "قَلَم",
+  "options": [
+   "Book",
+   "Pen",
+   "Sun",
+   "Water"
+  ],
+  "correctAnswer": "Pen",
+  "explanation": "قَلَم (qalam) means “Pen”.",
+  "points": 10
+ },
+ {
+  "id": "q003-3",
+  "lessonId": "lesson-003",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does مَاء mean?",
+  "arabicText": "مَاء",
+  "options": [
+   "Pen",
+   "Sun",
+   "Water",
+   "Book"
+  ],
+  "correctAnswer": "Water",
+  "explanation": "مَاء (maa') means “Water”.",
+  "points": 10
+ },
+ {
+  "id": "q003-4",
+  "lessonId": "lesson-003",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does شَمْس mean?",
+  "arabicText": "شَمْس",
+  "options": [
+   "Water",
+   "Book",
+   "Pen",
+   "Sun"
+  ],
+  "correctAnswer": "Sun",
+  "explanation": "شَمْس (shams) means “Sun”.",
+  "points": 10
+ },
+ {
+  "id": "q003-5",
+  "lessonId": "lesson-003",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “This is a book.”",
+  "arabicText": "هذا _____",
+  "options": [
+   "كِتَاب",
+   "شَمْس",
+   "مَاء",
+   "قَلَم"
+  ],
+  "correctAnswer": "كِتَاب",
+  "explanation": "The missing word is كِتَاب (kitaab): هَذَا كِتَابٌ. — This is a book.",
+  "points": 10
+ },
+ {
+  "id": "q003-6",
+  "lessonId": "lesson-003",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Pen”?",
+  "arabicText": null,
+  "options": [
+   "مَاء",
+   "كِتَاب",
+   "قَلَم",
+   "شَمْس"
+  ],
+  "correctAnswer": "قَلَم",
+  "explanation": "“Pen” is قَلَم (qalam).",
+  "points": 10
+ },
+ {
+  "id": "q003-7",
+  "lessonId": "lesson-003",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “I want water.”",
+  "arabicText": "أريد _____",
+  "options": [
+   "شَمْس",
+   "كِتَاب",
+   "مَاء",
+   "قَلَم"
+  ],
+  "correctAnswer": "مَاء",
+  "explanation": "The missing word is مَاء (maa'): أُرِيدُ مَاءً. — I want water.",
+  "points": 10
+ },
+ {
+  "id": "q003-8",
+  "lessonId": "lesson-003",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Sun”?",
+  "arabicText": null,
+  "options": [
+   "قَلَم",
+   "كِتَاب",
+   "مَاء",
+   "شَمْس"
+  ],
+  "correctAnswer": "شَمْس",
+  "explanation": "“Sun” is شَمْس (shams).",
+  "points": 10
+ },
+ {
+  "id": "q004-1",
+  "lessonId": "lesson-004",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does مَرْحَبًا mean?",
+  "arabicText": "مَرْحَبًا",
+  "options": [
+   "Thank you",
+   "Hello",
+   "Goodbye",
+   "Good morning"
+  ],
+  "correctAnswer": "Hello",
+  "explanation": "مَرْحَبًا (marhaban) means “Hello”.",
+  "points": 10
+ },
+ {
+  "id": "q004-2",
+  "lessonId": "lesson-004",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does صَبَاحُ الخَيْر mean?",
+  "arabicText": "صَبَاحُ الخَيْر",
+  "options": [
+   "Thank you",
+   "Hello",
+   "Good morning",
+   "Goodbye"
+  ],
+  "correctAnswer": "Good morning",
+  "explanation": "صَبَاحُ الخَيْر (sabaah al-khayr) means “Good morning”.",
+  "points": 10
+ },
+ {
+  "id": "q004-3",
+  "lessonId": "lesson-004",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does شُكْرًا mean?",
+  "arabicText": "شُكْرًا",
+  "options": [
+   "Good morning",
+   "Thank you",
+   "Goodbye",
+   "Hello"
+  ],
+  "correctAnswer": "Thank you",
+  "explanation": "شُكْرًا (shukran) means “Thank you”.",
+  "points": 10
+ },
+ {
+  "id": "q004-4",
+  "lessonId": "lesson-004",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does مَعَ السَّلَامَة mean?",
+  "arabicText": "مَعَ السَّلَامَة",
+  "options": [
+   "Hello",
+   "Good morning",
+   "Thank you",
+   "Goodbye"
+  ],
+  "correctAnswer": "Goodbye",
+  "explanation": "مَعَ السَّلَامَة (ma'a as-salaama) means “Goodbye”.",
+  "points": 10
+ },
+ {
+  "id": "q004-5",
+  "lessonId": "lesson-004",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “Hello, my friend.”",
+  "arabicText": "_____ يا صديقي",
+  "options": [
+   "شُكْرًا",
+   "صَبَاحُ الخَيْر",
+   "مَعَ السَّلَامَة",
+   "مَرْحَبًا"
+  ],
+  "correctAnswer": "مَرْحَبًا",
+  "explanation": "The missing word is مَرْحَبًا (marhaban): مَرْحَبًا يَا صَدِيقِي. — Hello, my friend.",
+  "points": 10
+ },
+ {
+  "id": "q004-6",
+  "lessonId": "lesson-004",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Good morning”?",
+  "arabicText": null,
+  "options": [
+   "صَبَاحُ الخَيْر",
+   "مَعَ السَّلَامَة",
+   "مَرْحَبًا",
+   "شُكْرًا"
+  ],
+  "correctAnswer": "صَبَاحُ الخَيْر",
+  "explanation": "“Good morning” is صَبَاحُ الخَيْر (sabaah al-khayr).",
+  "points": 10
+ },
+ {
+  "id": "q004-7",
+  "lessonId": "lesson-004",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “Thank you very much.”",
+  "arabicText": "_____ جزيلا",
+  "options": [
+   "صَبَاحُ الخَيْر",
+   "مَعَ السَّلَامَة",
+   "مَرْحَبًا",
+   "شُكْرًا"
+  ],
+  "correctAnswer": "شُكْرًا",
+  "explanation": "The missing word is شُكْرًا (shukran): شُكْرًا جَزِيلًا. — Thank you very much.",
+  "points": 10
+ },
+ {
+  "id": "q004-8",
+  "lessonId": "lesson-004",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Goodbye”?",
+  "arabicText": null,
+  "options": [
+   "مَعَ السَّلَامَة",
+   "مَرْحَبًا",
+   "صَبَاحُ الخَيْر",
+   "شُكْرًا"
+  ],
+  "correctAnswer": "مَعَ السَّلَامَة",
+  "explanation": "“Goodbye” is مَعَ السَّلَامَة (ma'a as-salaama).",
+  "points": 10
+ },
+ {
+  "id": "q005-1",
+  "lessonId": "lesson-005",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does أَنَا mean?",
+  "arabicText": "أَنَا",
+  "options": [
+   "I",
+   "My name",
+   "Student",
+   "From"
+  ],
+  "correctAnswer": "I",
+  "explanation": "أَنَا (ana) means “I”.",
+  "points": 10
+ },
+ {
+  "id": "q005-2",
+  "lessonId": "lesson-005",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does اِسْمِي mean?",
+  "arabicText": "اِسْمِي",
+  "options": [
+   "From",
+   "Student",
+   "My name",
+   "I"
+  ],
+  "correctAnswer": "My name",
+  "explanation": "اِسْمِي (ismi) means “My name”.",
+  "points": 10
+ },
+ {
+  "id": "q005-3",
+  "lessonId": "lesson-005",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does مِنْ mean?",
+  "arabicText": "مِنْ",
+  "options": [
+   "My name",
+   "From",
+   "Student",
+   "I"
+  ],
+  "correctAnswer": "From",
+  "explanation": "مِنْ (min) means “From”.",
+  "points": 10
+ },
+ {
+  "id": "q005-4",
+  "lessonId": "lesson-005",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does طَالِب mean?",
+  "arabicText": "طَالِب",
+  "options": [
+   "Student",
+   "I",
+   "My name",
+   "From"
+  ],
+  "correctAnswer": "Student",
+  "explanation": "طَالِب (taalib) means “Student”.",
+  "points": 10
+ },
+ {
+  "id": "q005-5",
+  "lessonId": "lesson-005",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “I am a student.”",
+  "arabicText": "_____ طالب",
+  "options": [
+   "اِسْمِي",
+   "أَنَا",
+   "مِنْ",
+   "طَالِب"
+  ],
+  "correctAnswer": "أَنَا",
+  "explanation": "The missing word is أَنَا (ana): أَنَا طَالِبٌ. — I am a student.",
+  "points": 10
+ },
+ {
+  "id": "q005-6",
+  "lessonId": "lesson-005",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “My name”?",
+  "arabicText": null,
+  "options": [
+   "طَالِب",
+   "مِنْ",
+   "أَنَا",
+   "اِسْمِي"
+  ],
+  "correctAnswer": "اِسْمِي",
+  "explanation": "“My name” is اِسْمِي (ismi).",
+  "points": 10
+ },
+ {
+  "id": "q005-7",
+  "lessonId": "lesson-005",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “I am from Jordan.”",
+  "arabicText": "أنا _____ الأردن",
+  "options": [
+   "مِنْ",
+   "أَنَا",
+   "اِسْمِي",
+   "طَالِب"
+  ],
+  "correctAnswer": "مِنْ",
+  "explanation": "The missing word is مِنْ (min): أَنَا مِنْ الأُرْدُن. — I am from Jordan.",
+  "points": 10
+ },
+ {
+  "id": "q005-8",
+  "lessonId": "lesson-005",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Student”?",
+  "arabicText": null,
+  "options": [
+   "اِسْمِي",
+   "مِنْ",
+   "أَنَا",
+   "طَالِب"
+  ],
+  "correctAnswer": "طَالِب",
+  "explanation": "“Student” is طَالِب (taalib).",
+  "points": 10
+ },
+ {
+  "id": "q006-1",
+  "lessonId": "lesson-006",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does وَاحِد mean?",
+  "arabicText": "وَاحِد",
+  "options": [
+   "Ten",
+   "Three",
+   "Two",
+   "One"
+  ],
+  "correctAnswer": "One",
+  "explanation": "وَاحِد (waahid) means “One”.",
+  "points": 10
+ },
+ {
+  "id": "q006-2",
+  "lessonId": "lesson-006",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does اِثْنَان mean?",
+  "arabicText": "اِثْنَان",
+  "options": [
+   "Two",
+   "Three",
+   "Ten",
+   "One"
+  ],
+  "correctAnswer": "Two",
+  "explanation": "اِثْنَان (ithnaan) means “Two”.",
+  "points": 10
+ },
+ {
+  "id": "q006-3",
+  "lessonId": "lesson-006",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does ثَلَاثَة mean?",
+  "arabicText": "ثَلَاثَة",
+  "options": [
+   "One",
+   "Two",
+   "Three",
+   "Ten"
+  ],
+  "correctAnswer": "Three",
+  "explanation": "ثَلَاثَة (thalaatha) means “Three”.",
+  "points": 10
+ },
+ {
+  "id": "q006-4",
+  "lessonId": "lesson-006",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does عَشَرَة mean?",
+  "arabicText": "عَشَرَة",
+  "options": [
+   "Ten",
+   "Two",
+   "One",
+   "Three"
+  ],
+  "correctAnswer": "Ten",
+  "explanation": "عَشَرَة (ashara) means “Ten”.",
+  "points": 10
+ },
+ {
+  "id": "q006-5",
+  "lessonId": "lesson-006",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “I have one brother.”",
+  "arabicText": "عندي أخ _____",
+  "options": [
+   "ثَلَاثَة",
+   "اِثْنَان",
+   "وَاحِد",
+   "عَشَرَة"
+  ],
+  "correctAnswer": "وَاحِد",
+  "explanation": "The missing word is وَاحِد (waahid): عِنْدِي أَخٌ وَاحِدٌ. — I have one brother.",
+  "points": 10
+ },
+ {
+  "id": "q006-6",
+  "lessonId": "lesson-006",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Two”?",
+  "arabicText": null,
+  "options": [
+   "ثَلَاثَة",
+   "اِثْنَان",
+   "عَشَرَة",
+   "وَاحِد"
+  ],
+  "correctAnswer": "اِثْنَان",
+  "explanation": "“Two” is اِثْنَان (ithnaan).",
+  "points": 10
+ },
+ {
+  "id": "q006-7",
+  "lessonId": "lesson-006",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “I drink three cups.”",
+  "arabicText": "أشرب _____ أكواب",
+  "options": [
+   "عَشَرَة",
+   "ثَلَاثَة",
+   "اِثْنَان",
+   "وَاحِد"
+  ],
+  "correctAnswer": "ثَلَاثَة",
+  "explanation": "The missing word is ثَلَاثَة (thalaatha): أَشْرَبُ ثَلَاثَةَ أَكْوَابٍ. — I drink three cups.",
+  "points": 10
+ },
+ {
+  "id": "q006-8",
+  "lessonId": "lesson-006",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Ten”?",
+  "arabicText": null,
+  "options": [
+   "عَشَرَة",
+   "ثَلَاثَة",
+   "اِثْنَان",
+   "وَاحِد"
+  ],
+  "correctAnswer": "عَشَرَة",
+  "explanation": "“Ten” is عَشَرَة (ashara).",
+  "points": 10
+ },
+ {
+  "id": "q007-1",
+  "lessonId": "lesson-007",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does أَحْمَر mean?",
+  "arabicText": "أَحْمَر",
+  "options": [
+   "White",
+   "Blue",
+   "Red",
+   "Green"
+  ],
+  "correctAnswer": "Red",
+  "explanation": "أَحْمَر (ahmar) means “Red”.",
+  "points": 10
+ },
+ {
+  "id": "q007-2",
+  "lessonId": "lesson-007",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does أَزْرَق mean?",
+  "arabicText": "أَزْرَق",
+  "options": [
+   "Blue",
+   "Green",
+   "White",
+   "Red"
+  ],
+  "correctAnswer": "Blue",
+  "explanation": "أَزْرَق (azraq) means “Blue”.",
+  "points": 10
+ },
+ {
+  "id": "q007-3",
+  "lessonId": "lesson-007",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does أَخْضَر mean?",
+  "arabicText": "أَخْضَر",
+  "options": [
+   "Blue",
+   "Red",
+   "White",
+   "Green"
+  ],
+  "correctAnswer": "Green",
+  "explanation": "أَخْضَر (akhdar) means “Green”.",
+  "points": 10
+ },
+ {
+  "id": "q007-4",
+  "lessonId": "lesson-007",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "What does أَبْيَض mean?",
+  "arabicText": "أَبْيَض",
+  "options": [
+   "White",
+   "Green",
+   "Red",
+   "Blue"
+  ],
+  "correctAnswer": "White",
+  "explanation": "أَبْيَض (abyad) means “White”.",
+  "points": 10
+ },
+ {
+  "id": "q007-5",
+  "lessonId": "lesson-007",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “I have a red pen.”",
+  "arabicText": "لدي قلم _____",
+  "options": [
+   "أَخْضَر",
+   "أَحْمَر",
+   "أَزْرَق",
+   "أَبْيَض"
+  ],
+  "correctAnswer": "أَحْمَر",
+  "explanation": "The missing word is أَحْمَر (ahmar): لَدَيَّ قَلَمٌ أَحْمَرُ. — I have a red pen.",
+  "points": 10
+ },
+ {
+  "id": "q007-6",
+  "lessonId": "lesson-007",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “Blue”?",
+  "arabicText": null,
+  "options": [
+   "أَخْضَر",
+   "أَبْيَض",
+   "أَحْمَر",
+   "أَزْرَق"
+  ],
+  "correctAnswer": "أَزْرَق",
+  "explanation": "“Blue” is أَزْرَق (azraq).",
+  "points": 10
+ },
+ {
+  "id": "q007-7",
+  "lessonId": "lesson-007",
+  "type": "sentence-completion",
+  "difficulty": "beginner",
+  "question": "Complete the sentence: “The grass is green.”",
+  "arabicText": "العشب _____",
+  "options": [
+   "أَزْرَق",
+   "أَبْيَض",
+   "أَخْضَر",
+   "أَحْمَر"
+  ],
+  "correctAnswer": "أَخْضَر",
+  "explanation": "The missing word is أَخْضَر (akhdar): العُشْبُ أَخْضَرُ. — The grass is green.",
+  "points": 10
+ },
+ {
+  "id": "q007-8",
+  "lessonId": "lesson-007",
+  "type": "multiple-choice",
+  "difficulty": "beginner",
+  "question": "Which Arabic word means “White”?",
+  "arabicText": null,
+  "options": [
+   "أَبْيَض",
+   "أَحْمَر",
+   "أَخْضَر",
+   "أَزْرَق"
+  ],
+  "correctAnswer": "أَبْيَض",
+  "explanation": "“White” is أَبْيَض (abyad).",
+  "points": 10
+ },
+ {
+  "id": "q008-1",
+  "lessonId": "lesson-008",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does أُمّ mean?",
+  "arabicText": "أُمّ",
+  "options": [
+   "Mother",
+   "Brother",
+   "Sister",
+   "Father"
+  ],
+  "correctAnswer": "Mother",
+  "explanation": "أُمّ (umm) means “Mother”.",
+  "points": 10
+ },
+ {
+  "id": "q008-2",
+  "lessonId": "lesson-008",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does أَب mean?",
+  "arabicText": "أَب",
+  "options": [
+   "Sister",
+   "Brother",
+   "Mother",
+   "Father"
+  ],
+  "correctAnswer": "Father",
+  "explanation": "أَب (ab) means “Father”.",
+  "points": 10
+ },
+ {
+  "id": "q008-3",
+  "lessonId": "lesson-008",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does أَخ mean?",
+  "arabicText": "أَخ",
+  "options": [
+   "Father",
+   "Brother",
+   "Sister",
+   "Mother"
+  ],
+  "correctAnswer": "Brother",
+  "explanation": "أَخ (akh) means “Brother”.",
+  "points": 10
+ },
+ {
+  "id": "q008-4",
+  "lessonId": "lesson-008",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does أُخْت mean?",
+  "arabicText": "أُخْت",
+  "options": [
+   "Brother",
+   "Mother",
+   "Sister",
+   "Father"
+  ],
+  "correctAnswer": "Sister",
+  "explanation": "أُخْت (ukht) means “Sister”.",
+  "points": 10
+ },
+ {
+  "id": "q008-5",
+  "lessonId": "lesson-008",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “This is Ahmad's mother.”",
+  "arabicText": "هذه _____ أحمد",
+  "options": [
+   "أُمّ",
+   "أَخ",
+   "أَب",
+   "أُخْت"
+  ],
+  "correctAnswer": "أُمّ",
+  "explanation": "The missing word is أُمّ (umm): هَذِهِ أُمّ أَحْمَدَ. — This is Ahmad's mother.",
+  "points": 10
+ },
+ {
+  "id": "q008-6",
+  "lessonId": "lesson-008",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Father”?",
+  "arabicText": null,
+  "options": [
+   "أَخ",
+   "أُمّ",
+   "أَب",
+   "أُخْت"
+  ],
+  "correctAnswer": "أَب",
+  "explanation": "“Father” is أَب (ab).",
+  "points": 10
+ },
+ {
+  "id": "q008-7",
+  "lessonId": "lesson-008",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “I have an older brother.”",
+  "arabicText": "لي _____ كبير",
+  "options": [
+   "أَخ",
+   "أَب",
+   "أُمّ",
+   "أُخْت"
+  ],
+  "correctAnswer": "أَخ",
+  "explanation": "The missing word is أَخ (akh): لِي أَخٌ كَبِيرٌ. — I have an older brother.",
+  "points": 10
+ },
+ {
+  "id": "q008-8",
+  "lessonId": "lesson-008",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Sister”?",
+  "arabicText": null,
+  "options": [
+   "أَخ",
+   "أُخْت",
+   "أُمّ",
+   "أَب"
+  ],
+  "correctAnswer": "أُخْت",
+  "explanation": "“Sister” is أُخْت (ukht).",
+  "points": 10
+ },
+ {
+  "id": "q009-1",
+  "lessonId": "lesson-009",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does خُبْز mean?",
+  "arabicText": "خُبْز",
+  "options": [
+   "Bread",
+   "Apple",
+   "Milk",
+   "Rice"
+  ],
+  "correctAnswer": "Bread",
+  "explanation": "خُبْز (khubz) means “Bread”.",
+  "points": 10
+ },
+ {
+  "id": "q009-2",
+  "lessonId": "lesson-009",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does تُفَّاح mean?",
+  "arabicText": "تُفَّاح",
+  "options": [
+   "Apple",
+   "Rice",
+   "Bread",
+   "Milk"
+  ],
+  "correctAnswer": "Apple",
+  "explanation": "تُفَّاح (tuffaah) means “Apple”.",
+  "points": 10
+ },
+ {
+  "id": "q009-3",
+  "lessonId": "lesson-009",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does حَلِيب mean?",
+  "arabicText": "حَلِيب",
+  "options": [
+   "Rice",
+   "Milk",
+   "Apple",
+   "Bread"
+  ],
+  "correctAnswer": "Milk",
+  "explanation": "حَلِيب (haleeb) means “Milk”.",
+  "points": 10
+ },
+ {
+  "id": "q009-4",
+  "lessonId": "lesson-009",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does أَرُزّ mean?",
+  "arabicText": "أَرُزّ",
+  "options": [
+   "Milk",
+   "Rice",
+   "Apple",
+   "Bread"
+  ],
+  "correctAnswer": "Rice",
+  "explanation": "أَرُزّ (aruzz) means “Rice”.",
+  "points": 10
+ },
+ {
+  "id": "q009-5",
+  "lessonId": "lesson-009",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “This is fresh bread.”",
+  "arabicText": "هذا _____ طازج",
+  "options": [
+   "حَلِيب",
+   "تُفَّاح",
+   "خُبْز",
+   "أَرُزّ"
+  ],
+  "correctAnswer": "خُبْز",
+  "explanation": "The missing word is خُبْز (khubz): هَذَا خُبْزٌ طَازَجٌ. — This is fresh bread.",
+  "points": 10
+ },
+ {
+  "id": "q009-6",
+  "lessonId": "lesson-009",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Apple”?",
+  "arabicText": null,
+  "options": [
+   "تُفَّاح",
+   "حَلِيب",
+   "خُبْز",
+   "أَرُزّ"
+  ],
+  "correctAnswer": "تُفَّاح",
+  "explanation": "“Apple” is تُفَّاح (tuffaah).",
+  "points": 10
+ },
+ {
+  "id": "q009-7",
+  "lessonId": "lesson-009",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Milk”?",
+  "arabicText": null,
+  "options": [
+   "أَرُزّ",
+   "حَلِيب",
+   "خُبْز",
+   "تُفَّاح"
+  ],
+  "correctAnswer": "حَلِيب",
+  "explanation": "“Milk” is حَلِيب (haleeb).",
+  "points": 10
+ },
+ {
+  "id": "q009-8",
+  "lessonId": "lesson-009",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Rice”?",
+  "arabicText": null,
+  "options": [
+   "أَرُزّ",
+   "خُبْز",
+   "حَلِيب",
+   "تُفَّاح"
+  ],
+  "correctAnswer": "أَرُزّ",
+  "explanation": "“Rice” is أَرُزّ (aruzz).",
+  "points": 10
+ },
+ {
+  "id": "q010-1",
+  "lessonId": "lesson-010",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does غُرْفَة mean?",
+  "arabicText": "غُرْفَة",
+  "options": [
+   "Table",
+   "Window",
+   "Kitchen",
+   "Room"
+  ],
+  "correctAnswer": "Room",
+  "explanation": "غُرْفَة (ghurfa) means “Room”.",
+  "points": 10
+ },
+ {
+  "id": "q010-2",
+  "lessonId": "lesson-010",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does مَطْبَخ mean?",
+  "arabicText": "مَطْبَخ",
+  "options": [
+   "Window",
+   "Kitchen",
+   "Table",
+   "Room"
+  ],
+  "correctAnswer": "Kitchen",
+  "explanation": "مَطْبَخ (matbakh) means “Kitchen”.",
+  "points": 10
+ },
+ {
+  "id": "q010-3",
+  "lessonId": "lesson-010",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does نَافِذَة mean?",
+  "arabicText": "نَافِذَة",
+  "options": [
+   "Window",
+   "Room",
+   "Kitchen",
+   "Table"
+  ],
+  "correctAnswer": "Window",
+  "explanation": "نَافِذَة (naafitha) means “Window”.",
+  "points": 10
+ },
+ {
+  "id": "q010-4",
+  "lessonId": "lesson-010",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does طَاوِلَة mean?",
+  "arabicText": "طَاوِلَة",
+  "options": [
+   "Table",
+   "Kitchen",
+   "Window",
+   "Room"
+  ],
+  "correctAnswer": "Table",
+  "explanation": "طَاوِلَة (taawila) means “Table”.",
+  "points": 10
+ },
+ {
+  "id": "q010-5",
+  "lessonId": "lesson-010",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “This is the bedroom.”",
+  "arabicText": "هذه _____ النوم",
+  "options": [
+   "مَطْبَخ",
+   "طَاوِلَة",
+   "غُرْفَة",
+   "نَافِذَة"
+  ],
+  "correctAnswer": "غُرْفَة",
+  "explanation": "The missing word is غُرْفَة (ghurfa): هَذِهِ غُرْفَةُ النَّوْمِ. — This is the bedroom.",
+  "points": 10
+ },
+ {
+  "id": "q010-6",
+  "lessonId": "lesson-010",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Kitchen”?",
+  "arabicText": null,
+  "options": [
+   "طَاوِلَة",
+   "مَطْبَخ",
+   "غُرْفَة",
+   "نَافِذَة"
+  ],
+  "correctAnswer": "مَطْبَخ",
+  "explanation": "“Kitchen” is مَطْبَخ (matbakh).",
+  "points": 10
+ },
+ {
+  "id": "q010-7",
+  "lessonId": "lesson-010",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Window”?",
+  "arabicText": null,
+  "options": [
+   "غُرْفَة",
+   "طَاوِلَة",
+   "نَافِذَة",
+   "مَطْبَخ"
+  ],
+  "correctAnswer": "نَافِذَة",
+  "explanation": "“Window” is نَافِذَة (naafitha).",
+  "points": 10
+ },
+ {
+  "id": "q010-8",
+  "lessonId": "lesson-010",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Table”?",
+  "arabicText": null,
+  "options": [
+   "غُرْفَة",
+   "نَافِذَة",
+   "مَطْبَخ",
+   "طَاوِلَة"
+  ],
+  "correctAnswer": "طَاوِلَة",
+  "explanation": "“Table” is طَاوِلَة (taawila).",
+  "points": 10
+ },
+ {
+  "id": "q011-1",
+  "lessonId": "lesson-011",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does سُوق mean?",
+  "arabicText": "سُوق",
+  "options": [
+   "Market",
+   "Price",
+   "Cheap",
+   "Expensive"
+  ],
+  "correctAnswer": "Market",
+  "explanation": "سُوق (suq) means “Market”.",
+  "points": 10
+ },
+ {
+  "id": "q011-2",
+  "lessonId": "lesson-011",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does ثَمَن mean?",
+  "arabicText": "ثَمَن",
+  "options": [
+   "Price",
+   "Market",
+   "Cheap",
+   "Expensive"
+  ],
+  "correctAnswer": "Price",
+  "explanation": "ثَمَن (thaman) means “Price”.",
+  "points": 10
+ },
+ {
+  "id": "q011-3",
+  "lessonId": "lesson-011",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does رَخِيص mean?",
+  "arabicText": "رَخِيص",
+  "options": [
+   "Market",
+   "Expensive",
+   "Cheap",
+   "Price"
+  ],
+  "correctAnswer": "Cheap",
+  "explanation": "رَخِيص (rakhees) means “Cheap”.",
+  "points": 10
+ },
+ {
+  "id": "q011-4",
+  "lessonId": "lesson-011",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does غَالٍ mean?",
+  "arabicText": "غَالٍ",
+  "options": [
+   "Cheap",
+   "Expensive",
+   "Market",
+   "Price"
+  ],
+  "correctAnswer": "Expensive",
+  "explanation": "غَالٍ (ghaalin) means “Expensive”.",
+  "points": 10
+ },
+ {
+  "id": "q011-5",
+  "lessonId": "lesson-011",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Market”?",
+  "arabicText": null,
+  "options": [
+   "ثَمَن",
+   "غَالٍ",
+   "سُوق",
+   "رَخِيص"
+  ],
+  "correctAnswer": "سُوق",
+  "explanation": "“Market” is سُوق (suq).",
+  "points": 10
+ },
+ {
+  "id": "q011-6",
+  "lessonId": "lesson-011",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Price”?",
+  "arabicText": null,
+  "options": [
+   "غَالٍ",
+   "ثَمَن",
+   "رَخِيص",
+   "سُوق"
+  ],
+  "correctAnswer": "ثَمَن",
+  "explanation": "“Price” is ثَمَن (thaman).",
+  "points": 10
+ },
+ {
+  "id": "q011-7",
+  "lessonId": "lesson-011",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “This shirt is cheap.”",
+  "arabicText": "هذا القميص _____",
+  "options": [
+   "ثَمَن",
+   "سُوق",
+   "رَخِيص",
+   "غَالٍ"
+  ],
+  "correctAnswer": "رَخِيص",
+  "explanation": "The missing word is رَخِيص (rakhees): هَذَا القَمِيصُ رَخِيصٌ. — This shirt is cheap.",
+  "points": 10
+ },
+ {
+  "id": "q011-8",
+  "lessonId": "lesson-011",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Expensive”?",
+  "arabicText": null,
+  "options": [
+   "ثَمَن",
+   "غَالٍ",
+   "رَخِيص",
+   "سُوق"
+  ],
+  "correctAnswer": "غَالٍ",
+  "explanation": "“Expensive” is غَالٍ (ghaalin).",
+  "points": 10
+ },
+ {
+  "id": "q012-1",
+  "lessonId": "lesson-012",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does مَدْرَسَة mean?",
+  "arabicText": "مَدْرَسَة",
+  "options": [
+   "School",
+   "Restaurant",
+   "Hospital",
+   "Mosque"
+  ],
+  "correctAnswer": "School",
+  "explanation": "مَدْرَسَة (madrasa) means “School”.",
+  "points": 10
+ },
+ {
+  "id": "q012-2",
+  "lessonId": "lesson-012",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does مُسْتَشْفَى mean?",
+  "arabicText": "مُسْتَشْفَى",
+  "options": [
+   "Restaurant",
+   "School",
+   "Mosque",
+   "Hospital"
+  ],
+  "correctAnswer": "Hospital",
+  "explanation": "مُسْتَشْفَى (mustashfa) means “Hospital”.",
+  "points": 10
+ },
+ {
+  "id": "q012-3",
+  "lessonId": "lesson-012",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does مَطْعَم mean?",
+  "arabicText": "مَطْعَم",
+  "options": [
+   "School",
+   "Mosque",
+   "Hospital",
+   "Restaurant"
+  ],
+  "correctAnswer": "Restaurant",
+  "explanation": "مَطْعَم (mat'am) means “Restaurant”.",
+  "points": 10
+ },
+ {
+  "id": "q012-4",
+  "lessonId": "lesson-012",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does مَسْجِد mean?",
+  "arabicText": "مَسْجِد",
+  "options": [
+   "Hospital",
+   "School",
+   "Restaurant",
+   "Mosque"
+  ],
+  "correctAnswer": "Mosque",
+  "explanation": "مَسْجِد (masjid) means “Mosque”.",
+  "points": 10
+ },
+ {
+  "id": "q012-5",
+  "lessonId": "lesson-012",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “School”?",
+  "arabicText": null,
+  "options": [
+   "مُسْتَشْفَى",
+   "مَسْجِد",
+   "مَطْعَم",
+   "مَدْرَسَة"
+  ],
+  "correctAnswer": "مَدْرَسَة",
+  "explanation": "“School” is مَدْرَسَة (madrasa).",
+  "points": 10
+ },
+ {
+  "id": "q012-6",
+  "lessonId": "lesson-012",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Hospital”?",
+  "arabicText": null,
+  "options": [
+   "مَطْعَم",
+   "مَدْرَسَة",
+   "مُسْتَشْفَى",
+   "مَسْجِد"
+  ],
+  "correctAnswer": "مُسْتَشْفَى",
+  "explanation": "“Hospital” is مُسْتَشْفَى (mustashfa).",
+  "points": 10
+ },
+ {
+  "id": "q012-7",
+  "lessonId": "lesson-012",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “This is a good restaurant.”",
+  "arabicText": "هذا _____ جيد",
+  "options": [
+   "مُسْتَشْفَى",
+   "مَسْجِد",
+   "مَدْرَسَة",
+   "مَطْعَم"
+  ],
+  "correctAnswer": "مَطْعَم",
+  "explanation": "The missing word is مَطْعَم (mat'am): هَذَا مَطْعَمٌ جَيِّدٌ. — This is a good restaurant.",
+  "points": 10
+ },
+ {
+  "id": "q012-8",
+  "lessonId": "lesson-012",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Mosque”?",
+  "arabicText": null,
+  "options": [
+   "مَطْعَم",
+   "مَسْجِد",
+   "مَدْرَسَة",
+   "مُسْتَشْفَى"
+  ],
+  "correctAnswer": "مَسْجِد",
+  "explanation": "“Mosque” is مَسْجِد (masjid).",
+  "points": 10
+ },
+ {
+  "id": "q013-1",
+  "lessonId": "lesson-013",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does سَيَّارَة mean?",
+  "arabicText": "سَيَّارَة",
+  "options": [
+   "Plane",
+   "Car",
+   "Train",
+   "Bus"
+  ],
+  "correctAnswer": "Car",
+  "explanation": "سَيَّارَة (sayyaara) means “Car”.",
+  "points": 10
+ },
+ {
+  "id": "q013-2",
+  "lessonId": "lesson-013",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does قِطَار mean?",
+  "arabicText": "قِطَار",
+  "options": [
+   "Plane",
+   "Car",
+   "Bus",
+   "Train"
+  ],
+  "correctAnswer": "Train",
+  "explanation": "قِطَار (qitaar) means “Train”.",
+  "points": 10
+ },
+ {
+  "id": "q013-3",
+  "lessonId": "lesson-013",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does حَافِلَة mean?",
+  "arabicText": "حَافِلَة",
+  "options": [
+   "Plane",
+   "Car",
+   "Bus",
+   "Train"
+  ],
+  "correctAnswer": "Bus",
+  "explanation": "حَافِلَة (haafila) means “Bus”.",
+  "points": 10
+ },
+ {
+  "id": "q013-4",
+  "lessonId": "lesson-013",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does طَائِرَة mean?",
+  "arabicText": "طَائِرَة",
+  "options": [
+   "Plane",
+   "Bus",
+   "Car",
+   "Train"
+  ],
+  "correctAnswer": "Plane",
+  "explanation": "طَائِرَة (taa'ira) means “Plane”.",
+  "points": 10
+ },
+ {
+  "id": "q013-5",
+  "lessonId": "lesson-013",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “I have a new car.”",
+  "arabicText": "عندي _____ جديدة",
+  "options": [
+   "طَائِرَة",
+   "قِطَار",
+   "سَيَّارَة",
+   "حَافِلَة"
+  ],
+  "correctAnswer": "سَيَّارَة",
+  "explanation": "The missing word is سَيَّارَة (sayyaara): عِنْدِي سَيَّارَةٌ جَدِيدَةٌ. — I have a new car.",
+  "points": 10
+ },
+ {
+  "id": "q013-6",
+  "lessonId": "lesson-013",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Train”?",
+  "arabicText": null,
+  "options": [
+   "طَائِرَة",
+   "سَيَّارَة",
+   "حَافِلَة",
+   "قِطَار"
+  ],
+  "correctAnswer": "قِطَار",
+  "explanation": "“Train” is قِطَار (qitaar).",
+  "points": 10
+ },
+ {
+  "id": "q013-7",
+  "lessonId": "lesson-013",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Bus”?",
+  "arabicText": null,
+  "options": [
+   "قِطَار",
+   "طَائِرَة",
+   "سَيَّارَة",
+   "حَافِلَة"
+  ],
+  "correctAnswer": "حَافِلَة",
+  "explanation": "“Bus” is حَافِلَة (haafila).",
+  "points": 10
+ },
+ {
+  "id": "q013-8",
+  "lessonId": "lesson-013",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Plane”?",
+  "arabicText": null,
+  "options": [
+   "سَيَّارَة",
+   "طَائِرَة",
+   "قِطَار",
+   "حَافِلَة"
+  ],
+  "correctAnswer": "طَائِرَة",
+  "explanation": "“Plane” is طَائِرَة (taa'ira).",
+  "points": 10
+ },
+ {
+  "id": "q014-1",
+  "lessonId": "lesson-014",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does يَمِين mean?",
+  "arabicText": "يَمِين",
+  "options": [
+   "Left",
+   "Behind",
+   "In front of",
+   "Right"
+  ],
+  "correctAnswer": "Right",
+  "explanation": "يَمِين (yameen) means “Right”.",
+  "points": 10
+ },
+ {
+  "id": "q014-2",
+  "lessonId": "lesson-014",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does يَسَار mean?",
+  "arabicText": "يَسَار",
+  "options": [
+   "Right",
+   "Left",
+   "Behind",
+   "In front of"
+  ],
+  "correctAnswer": "Left",
+  "explanation": "يَسَار (yasaar) means “Left”.",
+  "points": 10
+ },
+ {
+  "id": "q014-3",
+  "lessonId": "lesson-014",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does أَمَام mean?",
+  "arabicText": "أَمَام",
+  "options": [
+   "Left",
+   "Right",
+   "Behind",
+   "In front of"
+  ],
+  "correctAnswer": "In front of",
+  "explanation": "أَمَام (amaam) means “In front of”.",
+  "points": 10
+ },
+ {
+  "id": "q014-4",
+  "lessonId": "lesson-014",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does خَلْف mean?",
+  "arabicText": "خَلْف",
+  "options": [
+   "Right",
+   "In front of",
+   "Left",
+   "Behind"
+  ],
+  "correctAnswer": "Behind",
+  "explanation": "خَلْف (khalf) means “Behind”.",
+  "points": 10
+ },
+ {
+  "id": "q014-5",
+  "lessonId": "lesson-014",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Right”?",
+  "arabicText": null,
+  "options": [
+   "أَمَام",
+   "يَمِين",
+   "يَسَار",
+   "خَلْف"
+  ],
+  "correctAnswer": "يَمِين",
+  "explanation": "“Right” is يَمِين (yameen).",
+  "points": 10
+ },
+ {
+  "id": "q014-6",
+  "lessonId": "lesson-014",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Left”?",
+  "arabicText": null,
+  "options": [
+   "خَلْف",
+   "يَسَار",
+   "يَمِين",
+   "أَمَام"
+  ],
+  "correctAnswer": "يَسَار",
+  "explanation": "“Left” is يَسَار (yasaar).",
+  "points": 10
+ },
+ {
+  "id": "q014-7",
+  "lessonId": "lesson-014",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “The school is in front of the house.”",
+  "arabicText": "المدرسة _____ البيت",
+  "options": [
+   "يَمِين",
+   "خَلْف",
+   "يَسَار",
+   "أَمَام"
+  ],
+  "correctAnswer": "أَمَام",
+  "explanation": "The missing word is أَمَام (amaam): المَدْرَسَةُ أَمَامَ البَيْتِ. — The school is in front of the house.",
+  "points": 10
+ },
+ {
+  "id": "q014-8",
+  "lessonId": "lesson-014",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Behind”?",
+  "arabicText": null,
+  "options": [
+   "أَمَام",
+   "خَلْف",
+   "يَمِين",
+   "يَسَار"
+  ],
+  "correctAnswer": "خَلْف",
+  "explanation": "“Behind” is خَلْف (khalf).",
+  "points": 10
+ },
+ {
+  "id": "q015-1",
+  "lessonId": "lesson-015",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does اليَوْم mean?",
+  "arabicText": "اليَوْم",
+  "options": [
+   "Hour",
+   "Yesterday",
+   "Today",
+   "Tomorrow"
+  ],
+  "correctAnswer": "Today",
+  "explanation": "اليَوْم (al-yawm) means “Today”.",
+  "points": 10
+ },
+ {
+  "id": "q015-2",
+  "lessonId": "lesson-015",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does غَدًا mean?",
+  "arabicText": "غَدًا",
+  "options": [
+   "Hour",
+   "Yesterday",
+   "Today",
+   "Tomorrow"
+  ],
+  "correctAnswer": "Tomorrow",
+  "explanation": "غَدًا (ghadan) means “Tomorrow”.",
+  "points": 10
+ },
+ {
+  "id": "q015-3",
+  "lessonId": "lesson-015",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does أَمْس mean?",
+  "arabicText": "أَمْس",
+  "options": [
+   "Tomorrow",
+   "Hour",
+   "Yesterday",
+   "Today"
+  ],
+  "correctAnswer": "Yesterday",
+  "explanation": "أَمْس (ams) means “Yesterday”.",
+  "points": 10
+ },
+ {
+  "id": "q015-4",
+  "lessonId": "lesson-015",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "What does سَاعَة mean?",
+  "arabicText": "سَاعَة",
+  "options": [
+   "Tomorrow",
+   "Hour",
+   "Today",
+   "Yesterday"
+  ],
+  "correctAnswer": "Hour",
+  "explanation": "سَاعَة (saa'a) means “Hour”.",
+  "points": 10
+ },
+ {
+  "id": "q015-5",
+  "lessonId": "lesson-015",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “Today the weather is nice.”",
+  "arabicText": "_____ الجو جميل",
+  "options": [
+   "اليَوْم",
+   "سَاعَة",
+   "غَدًا",
+   "أَمْس"
+  ],
+  "correctAnswer": "اليَوْم",
+  "explanation": "The missing word is اليَوْم (al-yawm): اليَوْمَ الجَوُّ جَمِيلٌ. — Today the weather is nice.",
+  "points": 10
+ },
+ {
+  "id": "q015-6",
+  "lessonId": "lesson-015",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Tomorrow”?",
+  "arabicText": null,
+  "options": [
+   "اليَوْم",
+   "سَاعَة",
+   "غَدًا",
+   "أَمْس"
+  ],
+  "correctAnswer": "غَدًا",
+  "explanation": "“Tomorrow” is غَدًا (ghadan).",
+  "points": 10
+ },
+ {
+  "id": "q015-7",
+  "lessonId": "lesson-015",
+  "type": "sentence-completion",
+  "difficulty": "intermediate",
+  "question": "Complete the sentence: “I visited my grandmother yesterday.”",
+  "arabicText": "زرت جدتي _____",
+  "options": [
+   "غَدًا",
+   "سَاعَة",
+   "اليَوْم",
+   "أَمْس"
+  ],
+  "correctAnswer": "أَمْس",
+  "explanation": "The missing word is أَمْس (ams): زُرْتُ جَدَّتِي أَمْسِ. — I visited my grandmother yesterday.",
+  "points": 10
+ },
+ {
+  "id": "q015-8",
+  "lessonId": "lesson-015",
+  "type": "multiple-choice",
+  "difficulty": "intermediate",
+  "question": "Which Arabic word means “Hour”?",
+  "arabicText": null,
+  "options": [
+   "سَاعَة",
+   "اليَوْم",
+   "غَدًا",
+   "أَمْس"
+  ],
+  "correctAnswer": "سَاعَة",
+  "explanation": "“Hour” is سَاعَة (saa'a).",
+  "points": 10
+ },
+ {
+  "id": "q016-1",
+  "lessonId": "lesson-016",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does يَكْتُب mean?",
+  "arabicText": "يَكْتُب",
+  "options": [
+   "writes",
+   "eats",
+   "reads",
+   "goes"
+  ],
+  "correctAnswer": "writes",
+  "explanation": "يَكْتُب (yaktub) means “writes”.",
+  "points": 10
+ },
+ {
+  "id": "q016-2",
+  "lessonId": "lesson-016",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does يَقْرَأ mean?",
+  "arabicText": "يَقْرَأ",
+  "options": [
+   "eats",
+   "writes",
+   "reads",
+   "goes"
+  ],
+  "correctAnswer": "reads",
+  "explanation": "يَقْرَأ (yaqra') means “reads”.",
+  "points": 10
+ },
+ {
+  "id": "q016-3",
+  "lessonId": "lesson-016",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does يَذْهَب mean?",
+  "arabicText": "يَذْهَب",
+  "options": [
+   "goes",
+   "reads",
+   "writes",
+   "eats"
+  ],
+  "correctAnswer": "goes",
+  "explanation": "يَذْهَب (yadhhab) means “goes”.",
+  "points": 10
+ },
+ {
+  "id": "q016-4",
+  "lessonId": "lesson-016",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does يَأْكُل mean?",
+  "arabicText": "يَأْكُل",
+  "options": [
+   "reads",
+   "eats",
+   "writes",
+   "goes"
+  ],
+  "correctAnswer": "eats",
+  "explanation": "يَأْكُل (ya'kul) means “eats”.",
+  "points": 10
+ },
+ {
+  "id": "q016-5",
+  "lessonId": "lesson-016",
+  "type": "sentence-completion",
+  "difficulty": "advanced",
+  "question": "Complete the sentence: “He writes a letter.”",
+  "arabicText": "هو _____ رسالة",
+  "options": [
+   "يَأْكُل",
+   "يَذْهَب",
+   "يَقْرَأ",
+   "يَكْتُب"
+  ],
+  "correctAnswer": "يَكْتُب",
+  "explanation": "The missing word is يَكْتُب (yaktub): هُوَ يَكْتُبُ رِسَالَةً. — He writes a letter.",
+  "points": 10
+ },
+ {
+  "id": "q016-6",
+  "lessonId": "lesson-016",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "Which Arabic word means “reads”?",
+  "arabicText": null,
+  "options": [
+   "يَقْرَأ",
+   "يَكْتُب",
+   "يَأْكُل",
+   "يَذْهَب"
+  ],
+  "correctAnswer": "يَقْرَأ",
+  "explanation": "“reads” is يَقْرَأ (yaqra').",
+  "points": 10
+ },
+ {
+  "id": "q016-7",
+  "lessonId": "lesson-016",
+  "type": "sentence-completion",
+  "difficulty": "advanced",
+  "question": "Complete the sentence: “Ahmad goes to work.”",
+  "arabicText": "_____ أحمد إلى العمل",
+  "options": [
+   "يَقْرَأ",
+   "يَأْكُل",
+   "يَكْتُب",
+   "يَذْهَب"
+  ],
+  "correctAnswer": "يَذْهَب",
+  "explanation": "The missing word is يَذْهَب (yadhhab): يَذْهَبُ أَحْمَدُ إِلَى العَمَلِ. — Ahmad goes to work.",
+  "points": 10
+ },
+ {
+  "id": "q016-8",
+  "lessonId": "lesson-016",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "Which Arabic word means “eats”?",
+  "arabicText": null,
+  "options": [
+   "يَقْرَأ",
+   "يَأْكُل",
+   "يَكْتُب",
+   "يَذْهَب"
+  ],
+  "correctAnswer": "يَأْكُل",
+  "explanation": "“eats” is يَأْكُل (ya'kul).",
+  "points": 10
+ },
+ {
+  "id": "q017-1",
+  "lessonId": "lesson-017",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does كَتَبَ mean?",
+  "arabicText": "كَتَبَ",
+  "options": [
+   "wrote",
+   "went",
+   "read",
+   "ate"
+  ],
+  "correctAnswer": "wrote",
+  "explanation": "كَتَبَ (kataba) means “wrote”.",
+  "points": 10
+ },
+ {
+  "id": "q017-2",
+  "lessonId": "lesson-017",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does قَرَأَ mean?",
+  "arabicText": "قَرَأَ",
+  "options": [
+   "ate",
+   "read",
+   "wrote",
+   "went"
+  ],
+  "correctAnswer": "read",
+  "explanation": "قَرَأَ (qara'a) means “read”.",
+  "points": 10
+ },
+ {
+  "id": "q017-3",
+  "lessonId": "lesson-017",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does ذَهَبَ mean?",
+  "arabicText": "ذَهَبَ",
+  "options": [
+   "read",
+   "went",
+   "ate",
+   "wrote"
+  ],
+  "correctAnswer": "went",
+  "explanation": "ذَهَبَ (dhahaba) means “went”.",
+  "points": 10
+ },
+ {
+  "id": "q017-4",
+  "lessonId": "lesson-017",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does أَكَلَ mean?",
+  "arabicText": "أَكَلَ",
+  "options": [
+   "wrote",
+   "read",
+   "went",
+   "ate"
+  ],
+  "correctAnswer": "ate",
+  "explanation": "أَكَلَ (akala) means “ate”.",
+  "points": 10
+ },
+ {
+  "id": "q017-5",
+  "lessonId": "lesson-017",
+  "type": "sentence-completion",
+  "difficulty": "advanced",
+  "question": "Complete the sentence: “The student wrote the lesson.”",
+  "arabicText": "_____ الطالب الدرس",
+  "options": [
+   "كَتَبَ",
+   "قَرَأَ",
+   "أَكَلَ",
+   "ذَهَبَ"
+  ],
+  "correctAnswer": "كَتَبَ",
+  "explanation": "The missing word is كَتَبَ (kataba): كَتَبَ الطَّالِبُ الدَّرْسَ. — The student wrote the lesson.",
+  "points": 10
+ },
+ {
+  "id": "q017-6",
+  "lessonId": "lesson-017",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "Which Arabic word means “read”?",
+  "arabicText": null,
+  "options": [
+   "قَرَأَ",
+   "ذَهَبَ",
+   "كَتَبَ",
+   "أَكَلَ"
+  ],
+  "correctAnswer": "قَرَأَ",
+  "explanation": "“read” is قَرَأَ (qara'a).",
+  "points": 10
+ },
+ {
+  "id": "q017-7",
+  "lessonId": "lesson-017",
+  "type": "sentence-completion",
+  "difficulty": "advanced",
+  "question": "Complete the sentence: “My father went to work yesterday.”",
+  "arabicText": "_____ أبي إلى العمل أمس",
+  "options": [
+   "أَكَلَ",
+   "ذَهَبَ",
+   "كَتَبَ",
+   "قَرَأَ"
+  ],
+  "correctAnswer": "ذَهَبَ",
+  "explanation": "The missing word is ذَهَبَ (dhahaba): ذَهَبَ أَبِي إِلَى العَمَلِ أَمْسِ. — My father went to work yesterday.",
+  "points": 10
+ },
+ {
+  "id": "q017-8",
+  "lessonId": "lesson-017",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "Which Arabic word means “ate”?",
+  "arabicText": null,
+  "options": [
+   "ذَهَبَ",
+   "كَتَبَ",
+   "أَكَلَ",
+   "قَرَأَ"
+  ],
+  "correctAnswer": "أَكَلَ",
+  "explanation": "“ate” is أَكَلَ (akala).",
+  "points": 10
+ },
+ {
+  "id": "q018-1",
+  "lessonId": "lesson-018",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does تَفَضَّلْ mean?",
+  "arabicText": "تَفَضَّلْ",
+  "options": [
+   "Please",
+   "Allow me",
+   "Please, go ahead",
+   "Excuse me"
+  ],
+  "correctAnswer": "Please, go ahead",
+  "explanation": "تَفَضَّلْ (tafaddal) means “Please, go ahead”.",
+  "points": 10
+ },
+ {
+  "id": "q018-2",
+  "lessonId": "lesson-018",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does عَفْوًا mean?",
+  "arabicText": "عَفْوًا",
+  "options": [
+   "Excuse me",
+   "Allow me",
+   "Please, go ahead",
+   "Please"
+  ],
+  "correctAnswer": "Excuse me",
+  "explanation": "عَفْوًا (afwan) means “Excuse me”.",
+  "points": 10
+ },
+ {
+  "id": "q018-3",
+  "lessonId": "lesson-018",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does مِنْ فَضْلِكَ mean?",
+  "arabicText": "مِنْ فَضْلِكَ",
+  "options": [
+   "Please, go ahead",
+   "Excuse me",
+   "Please",
+   "Allow me"
+  ],
+  "correctAnswer": "Please",
+  "explanation": "مِنْ فَضْلِكَ (min fadlika) means “Please”.",
+  "points": 10
+ },
+ {
+  "id": "q018-4",
+  "lessonId": "lesson-018",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "What does اِسْمَحْ لِي mean?",
+  "arabicText": "اِسْمَحْ لِي",
+  "options": [
+   "Please, go ahead",
+   "Please",
+   "Allow me",
+   "Excuse me"
+  ],
+  "correctAnswer": "Allow me",
+  "explanation": "اِسْمَحْ لِي (ismah li) means “Allow me”.",
+  "points": 10
+ },
+ {
+  "id": "q018-5",
+  "lessonId": "lesson-018",
+  "type": "sentence-completion",
+  "difficulty": "advanced",
+  "question": "Complete the sentence: “Please, have a seat.”",
+  "arabicText": "_____ بالجلوس",
+  "options": [
+   "مِنْ فَضْلِكَ",
+   "تَفَضَّلْ",
+   "عَفْوًا",
+   "اِسْمَحْ لِي"
+  ],
+  "correctAnswer": "تَفَضَّلْ",
+  "explanation": "The missing word is تَفَضَّلْ (tafaddal): تَفَضَّلْ بِالجُلُوسِ. — Please, have a seat.",
+  "points": 10
+ },
+ {
+  "id": "q018-6",
+  "lessonId": "lesson-018",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "Which Arabic word means “Excuse me”?",
+  "arabicText": null,
+  "options": [
+   "عَفْوًا",
+   "تَفَضَّلْ",
+   "اِسْمَحْ لِي",
+   "مِنْ فَضْلِكَ"
+  ],
+  "correctAnswer": "عَفْوًا",
+  "explanation": "“Excuse me” is عَفْوًا (afwan).",
+  "points": 10
+ },
+ {
+  "id": "q018-7",
+  "lessonId": "lesson-018",
+  "type": "sentence-completion",
+  "difficulty": "advanced",
+  "question": "Complete the sentence: “Please give me the water.”",
+  "arabicText": "_____ أعطني الماء",
+  "options": [
+   "عَفْوًا",
+   "تَفَضَّلْ",
+   "اِسْمَحْ لِي",
+   "مِنْ فَضْلِكَ"
+  ],
+  "correctAnswer": "مِنْ فَضْلِكَ",
+  "explanation": "The missing word is مِنْ فَضْلِكَ (min fadlika): مِنْ فَضْلِكَ، أَعْطِنِي المَاءَ. — Please give me the water.",
+  "points": 10
+ },
+ {
+  "id": "q018-8",
+  "lessonId": "lesson-018",
+  "type": "multiple-choice",
+  "difficulty": "advanced",
+  "question": "Which Arabic word means “Allow me”?",
+  "arabicText": null,
+  "options": [
+   "اِسْمَحْ لِي",
+   "مِنْ فَضْلِكَ",
+   "تَفَضَّلْ",
+   "عَفْوًا"
+  ],
+  "correctAnswer": "اِسْمَحْ لِي",
+  "explanation": "“Allow me” is اِسْمَحْ لِي (ismah li).",
+  "points": 10
+ }
+]

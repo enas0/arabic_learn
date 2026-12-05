@@ -1,0 +1,110 @@
+[
+ {
+  "id": "world-1",
+  "order": 1,
+  "title": "Arabic Foundations",
+  "icon": "🔤",
+  "description": "Meet the alphabet, its sounds and your very first words.",
+  "colors": [
+   "#55BCEB",
+   "#8DE3E7"
+  ],
+  "level": "beginner",
+  "lessonIds": [
+   "lesson-001",
+   "lesson-002",
+   "lesson-003"
+  ],
+  "quizId": "quiz-1"
+ },
+ {
+  "id": "world-2",
+  "order": 2,
+  "title": "First Words",
+  "icon": "👋",
+  "description": "Greet people, introduce yourself, count and name colors.",
+  "colors": [
+   "#8DE3E7",
+   "#83DCC2"
+  ],
+  "level": "beginner",
+  "lessonIds": [
+   "lesson-004",
+   "lesson-005",
+   "lesson-006",
+   "lesson-007"
+  ],
+  "quizId": "quiz-2"
+ },
+ {
+  "id": "world-3",
+  "order": 3,
+  "title": "Everyday Life",
+  "icon": "🏠",
+  "description": "Talk about family, food, your home and shopping.",
+  "colors": [
+   "#83DCC2",
+   "#9585ED"
+  ],
+  "level": "intermediate",
+  "lessonIds": [
+   "lesson-008",
+   "lesson-009",
+   "lesson-010",
+   "lesson-011"
+  ],
+  "quizId": "quiz-3"
+ },
+ {
+  "id": "world-4",
+  "order": 4,
+  "title": "Around the City",
+  "icon": "🏙️",
+  "description": "Find places, take transport, ask directions and tell time.",
+  "colors": [
+   "#2676C9",
+   "#55BCEB"
+  ],
+  "level": "intermediate",
+  "lessonIds": [
+   "lesson-012",
+   "lesson-013",
+   "lesson-014",
+   "lesson-015"
+  ],
+  "quizId": "quiz-4"
+ },
+ {
+  "id": "world-5",
+  "order": 5,
+  "title": "Conversations",
+  "icon": "💬",
+  "description": "Use verbs in the present tense to say what people do.",
+  "colors": [
+   "#9585ED",
+   "#55BCEB"
+  ],
+  "level": "advanced",
+  "lessonIds": [
+   "lesson-016"
+  ],
+  "quizId": "quiz-5"
+ },
+ {
+  "id": "world-6",
+  "order": 6,
+  "title": "Arabic Mastery",
+  "icon": "🏆",
+  "description": "Past tense and polite, formal expressions.",
+  "colors": [
+   "#9585ED",
+   "#2676C9"
+  ],
+  "level": "advanced",
+  "lessonIds": [
+   "lesson-017",
+   "lesson-018"
+  ],
+  "quizId": "quiz-6"
+ }
+]

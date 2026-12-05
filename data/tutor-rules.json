@@ -1,0 +1,114 @@
+{
+ "corrections": [
+  {
+   "wrong": "هذا كتاب كبيرة",
+   "right": "هَذَا كِتَابٌ كَبِيرٌ",
+   "why": "Adjectives must match the noun's gender. كِتَاب is masculine, so use كَبِير, not كَبِيرَة."
+  },
+  {
+   "wrong": "هذه بيت",
+   "right": "هَذَا بَيْتٌ",
+   "why": "بَيْت is masculine, so use هَذَا (this, masculine) instead of هَذِهِ."
+  },
+  {
+   "wrong": "انا اسم",
+   "right": "اِسْمِي",
+   "why": "Say اِسْمِي (my name is) rather than أَنَا اِسْم. You can also say اِسْمِي أَحْمَد."
+  },
+  {
+   "wrong": "هو يكتبون",
+   "right": "هُمْ يَكْتُبُونَ",
+   "why": "The verb ending ـُونَ is for 'they'. Match the pronoun with هُمْ."
+  },
+  {
+   "wrong": "ثلاث كتب",
+   "right": "ثَلَاثَةُ كُتُبٍ",
+   "why": "Numbers 3-10 take the opposite gender of the noun. كُتُب is treated as masculine, so use ثَلَاثَة."
+  },
+  {
+   "wrong": "انا طالبة هو",
+   "right": "أَنَا طَالِبَةٌ",
+   "why": "Do not add هُوَ (he) after أَنَا. Arabic does not need an extra pronoun to say 'I am a student'."
+  }
+ ],
+ "intents": [
+  {
+   "id": "intro",
+   "keywords": [
+    "introduce",
+    "myself",
+    "name"
+   ],
+   "reply": "Here is a simple introduction:\n\nأَهْلًا! اِسْمِي ... وَأَنَا مِنْ ...\n(Hello! My name is ... and I am from ...)\n\nأَنَا طَالِبٌ. (I am a student.)",
+   "followUp": "Try writing your own introduction in Arabic and I will check it for a few common mistakes."
+  },
+  {
+   "id": "correct",
+   "keywords": [
+    "correct",
+    "mistake",
+    "check"
+   ],
+   "reply": "Type an Arabic sentence and I will check it against a list of common learner mistakes (such as gender agreement). Try: هذا كتاب كبيرة",
+   "followUp": null
+  },
+  {
+   "id": "explain",
+   "keywords": [
+    "explain",
+    "word",
+    "meaning"
+   ],
+   "reply": "Type an Arabic word from your lessons (for example كتاب) and I will explain it with an example.",
+   "followUp": null
+  },
+  {
+   "id": "restaurant",
+   "keywords": [
+    "restaurant",
+    "order",
+    "waiter"
+   ],
+   "reply": "Let's practise! I'll be the waiter. Reply in Arabic or English.",
+   "followUp": null
+  },
+  {
+   "id": "quiz",
+   "keywords": [
+    "quiz",
+    "test"
+   ],
+   "reply": "Quick vocabulary quiz!",
+   "followUp": null
+  },
+  {
+   "id": "hello",
+   "keywords": [
+    "hello",
+    "hi",
+    "hey",
+    "salam"
+   ],
+   "reply": "مَرْحَبًا! Hello! Tell me what you would like to practise.",
+   "followUp": null
+  }
+ ],
+ "restaurant": [
+  {
+   "ar": "أَهْلًا وَسَهْلًا! مَاذَا تُرِيدُ؟",
+   "en": "Welcome! What would you like?",
+   "hint": "Try: أُرِيدُ مَاءً (I want water)"
+  },
+  {
+   "ar": "حَسَنًا. هَلْ تُرِيدُ خُبْزًا أَيْضًا؟",
+   "en": "Okay. Do you want bread as well?",
+   "hint": "Try: نَعَمْ، مِنْ فَضْلِكَ (Yes, please)"
+  },
+  {
+   "ar": "تَفَضَّلْ. بِالهَنَاءِ وَالشِّفَاء!",
+   "en": "Here you go. Enjoy your meal!",
+   "hint": "Try: شُكْرًا (Thank you)"
+  }
+ ],
+ "fallback": "I am a simple rule-based tutor, so I can only check a few common mistakes, explain words from your lessons, run a mini quiz or practise a restaurant conversation. Try one of the suggested prompts."
+}

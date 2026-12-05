@@ -1,0 +1,810 @@
+[
+ {
+  "id": "lesson-001",
+  "worldId": "world-1",
+  "level": "beginner",
+  "order": 1,
+  "title": "Arabic Alphabet",
+  "description": "Learn 4 new words: Alif (the letter A), Baa (the letter B), Taa (the letter T), Thaa (the letter Th).",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v001",
+   "v002",
+   "v003",
+   "v004"
+  ],
+  "explanation": "Arabic is written right to left and most letters join. Learn the names of the first four letters in order.",
+  "examples": [
+   {
+    "arabic": "الأَلِفُ هُوَ الحَرْفُ الأَوَّلُ.",
+    "english": "Alif is the first letter."
+   },
+   {
+    "arabic": "البَاءُ هِيَ الحَرْفُ الثَّانِي.",
+    "english": "Baa is the second letter."
+   },
+   {
+    "arabic": "التَّاءُ هِيَ الحَرْفُ الثَّالِثُ.",
+    "english": "Taa is the third letter."
+   },
+   {
+    "arabic": "الثَّاءُ هِيَ الحَرْفُ الرَّابِعُ.",
+    "english": "Thaa is the fourth letter."
+   }
+  ],
+  "prerequisites": [],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-002",
+  "worldId": "world-1",
+  "level": "beginner",
+  "order": 2,
+  "title": "Letter Sounds",
+  "description": "Learn 4 new words: Door, Dates, Camel, Garment.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v005",
+   "v006",
+   "v007",
+   "v008"
+  ],
+  "explanation": "Short vowel marks (fatha, kasra, damma) tell you how to pronounce a letter. Here are words that start with ب ت ج ث.",
+  "examples": [
+   {
+    "arabic": "البَابُ مَفْتُوحٌ.",
+    "english": "The door is open."
+   },
+   {
+    "arabic": "أُحِبُّ التَّمْرَ.",
+    "english": "I like dates."
+   },
+   {
+    "arabic": "الجَمَلُ كَبِيرٌ.",
+    "english": "The camel is big."
+   },
+   {
+    "arabic": "هَذَا ثَوْبٌ جَدِيدٌ.",
+    "english": "This is a new garment."
+   }
+  ],
+  "prerequisites": [
+   "lesson-001"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-003",
+  "worldId": "world-1",
+  "level": "beginner",
+  "order": 3,
+  "title": "Basic Words",
+  "description": "Learn 4 new words: Book, Pen, Water, Sun.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v009",
+   "v010",
+   "v011",
+   "v012"
+  ],
+  "explanation": "Arabic has no word for 'is' in simple sentences: هَذَا كِتَابٌ literally means 'this book'.",
+  "examples": [
+   {
+    "arabic": "هَذَا كِتَابٌ.",
+    "english": "This is a book."
+   },
+   {
+    "arabic": "أَيْنَ القَلَمُ؟",
+    "english": "Where is the pen?"
+   },
+   {
+    "arabic": "أُرِيدُ مَاءً.",
+    "english": "I want water."
+   },
+   {
+    "arabic": "الشَّمْسُ سَاطِعَةٌ.",
+    "english": "The sun is bright."
+   }
+  ],
+  "prerequisites": [
+   "lesson-002"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-004",
+  "worldId": "world-2",
+  "level": "beginner",
+  "order": 4,
+  "title": "Greetings",
+  "description": "Learn 4 new words: Hello, Good morning, Thank you, Goodbye.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v013",
+   "v014",
+   "v015",
+   "v016"
+  ],
+  "explanation": "Greetings are often answered with a matching phrase. Say مَرْحَبًا to anyone at any time.",
+  "examples": [
+   {
+    "arabic": "مَرْحَبًا يَا صَدِيقِي.",
+    "english": "Hello, my friend."
+   },
+   {
+    "arabic": "صَبَاحُ الخَيْرِ يَا أُسْتَاذ.",
+    "english": "Good morning, teacher."
+   },
+   {
+    "arabic": "شُكْرًا جَزِيلًا.",
+    "english": "Thank you very much."
+   },
+   {
+    "arabic": "مَعَ السَّلَامَةِ، إِلَى اللِّقَاء.",
+    "english": "Goodbye, see you soon."
+   }
+  ],
+  "prerequisites": [
+   "lesson-003"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-005",
+  "worldId": "world-2",
+  "level": "beginner",
+  "order": 5,
+  "title": "Introductions",
+  "description": "Learn 4 new words: I, My name, From, Student.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v017",
+   "v018",
+   "v019",
+   "v020"
+  ],
+  "explanation": "Add ـي to a noun to mean 'my': اِسْمٌ becomes اِسْمِي (my name).",
+  "examples": [
+   {
+    "arabic": "أَنَا طَالِبٌ.",
+    "english": "I am a student."
+   },
+   {
+    "arabic": "اِسْمِي سَارَة.",
+    "english": "My name is Sara."
+   },
+   {
+    "arabic": "أَنَا مِنْ الأُرْدُن.",
+    "english": "I am from Jordan."
+   },
+   {
+    "arabic": "هُوَ طَالِبٌ جَيِّدٌ.",
+    "english": "He is a good student."
+   }
+  ],
+  "prerequisites": [
+   "lesson-004"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-006",
+  "worldId": "world-2",
+  "level": "beginner",
+  "order": 6,
+  "title": "Numbers",
+  "description": "Learn 4 new words: One, Two, Three, Ten.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v021",
+   "v022",
+   "v023",
+   "v024"
+  ],
+  "explanation": "Numbers 3 to 10 use the opposite gender of the noun they count. Start by recognising the numbers themselves.",
+  "examples": [
+   {
+    "arabic": "عِنْدِي أَخٌ وَاحِدٌ.",
+    "english": "I have one brother."
+   },
+   {
+    "arabic": "فِي الصَّفِّ اِثْنَانِ وَعِشْرُونَ طَالِبًا.",
+    "english": "There are twenty-two students in the class."
+   },
+   {
+    "arabic": "أَشْرَبُ ثَلَاثَةَ أَكْوَابٍ.",
+    "english": "I drink three cups."
+   },
+   {
+    "arabic": "لَدَيَّ عَشَرَةُ كُتُبٍ.",
+    "english": "I have ten books."
+   }
+  ],
+  "prerequisites": [
+   "lesson-005"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-007",
+  "worldId": "world-2",
+  "level": "beginner",
+  "order": 7,
+  "title": "Colors",
+  "description": "Learn 4 new words: Red, Blue, Green, White.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v025",
+   "v026",
+   "v027",
+   "v028"
+  ],
+  "explanation": "Adjectives come after the noun and agree with it: قَلَمٌ أَزْرَقُ (a blue pen).",
+  "examples": [
+   {
+    "arabic": "لَدَيَّ قَلَمٌ أَحْمَرُ.",
+    "english": "I have a red pen."
+   },
+   {
+    "arabic": "هَذَا قَلَمٌ أَزْرَقُ.",
+    "english": "This is a blue pen."
+   },
+   {
+    "arabic": "العُشْبُ أَخْضَرُ.",
+    "english": "The grass is green."
+   },
+   {
+    "arabic": "الثَّلْجُ أَبْيَضُ.",
+    "english": "Snow is white."
+   }
+  ],
+  "prerequisites": [
+   "lesson-006"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-008",
+  "worldId": "world-3",
+  "level": "intermediate",
+  "order": 8,
+  "title": "Family",
+  "description": "Learn 4 new words: Mother, Father, Brother, Sister.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v029",
+   "v030",
+   "v031",
+   "v032"
+  ],
+  "explanation": "Family words take ـي for 'my': أَب (father) becomes أَبِي (my father).",
+  "examples": [
+   {
+    "arabic": "هَذِهِ أُمّ أَحْمَدَ.",
+    "english": "This is Ahmad's mother."
+   },
+   {
+    "arabic": "أَبِي مُهَنْدِسٌ.",
+    "english": "My father is an engineer."
+   },
+   {
+    "arabic": "لِي أَخٌ كَبِيرٌ.",
+    "english": "I have an older brother."
+   },
+   {
+    "arabic": "أُخْتِي صَغِيرَةٌ.",
+    "english": "My sister is little."
+   }
+  ],
+  "prerequisites": [
+   "lesson-007"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-009",
+  "worldId": "world-3",
+  "level": "intermediate",
+  "order": 9,
+  "title": "Food",
+  "description": "Learn 4 new words: Bread, Apple, Milk, Rice.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v033",
+   "v034",
+   "v035",
+   "v036"
+  ],
+  "explanation": "Use أُرِيدُ (I want) plus a noun to order or ask for food.",
+  "examples": [
+   {
+    "arabic": "هَذَا خُبْزٌ طَازَجٌ.",
+    "english": "This is fresh bread."
+   },
+   {
+    "arabic": "التُّفَّاحُ لَذِيذٌ.",
+    "english": "Apples are delicious."
+   },
+   {
+    "arabic": "أَشْرَبُ الحَلِيبَ كُلَّ صَبَاحٍ.",
+    "english": "I drink milk every morning."
+   },
+   {
+    "arabic": "نَأْكُلُ الأَرُزَّ مَعَ الدَّجَاجِ.",
+    "english": "We eat rice with chicken."
+   }
+  ],
+  "prerequisites": [
+   "lesson-008"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-010",
+  "worldId": "world-3",
+  "level": "intermediate",
+  "order": 10,
+  "title": "Home",
+  "description": "Learn 4 new words: Room, Kitchen, Window, Table.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v037",
+   "v038",
+   "v039",
+   "v040"
+  ],
+  "explanation": "Use فِي (in) and عَلَى (on) to say where things are.",
+  "examples": [
+   {
+    "arabic": "هَذِهِ غُرْفَةُ النَّوْمِ.",
+    "english": "This is the bedroom."
+   },
+   {
+    "arabic": "أُمِّي فِي المَطْبَخِ.",
+    "english": "My mother is in the kitchen."
+   },
+   {
+    "arabic": "اِفْتَحِ النَّافِذَةَ مِنْ فَضْلِكَ.",
+    "english": "Please open the window."
+   },
+   {
+    "arabic": "الكِتَابُ عَلَى الطَّاوِلَةِ.",
+    "english": "The book is on the table."
+   }
+  ],
+  "prerequisites": [
+   "lesson-009"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-011",
+  "worldId": "world-3",
+  "level": "intermediate",
+  "order": 11,
+  "title": "Shopping",
+  "description": "Learn 4 new words: Market, Price, Cheap, Expensive.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v041",
+   "v042",
+   "v043",
+   "v044"
+  ],
+  "explanation": "مَا ثَمَنُ...؟ (What is the price of...?) is the key question when shopping.",
+  "examples": [
+   {
+    "arabic": "أَذْهَبُ إِلَى السُّوقِ.",
+    "english": "I go to the market."
+   },
+   {
+    "arabic": "مَا ثَمَنُ هَذَا؟",
+    "english": "What is the price of this?"
+   },
+   {
+    "arabic": "هَذَا القَمِيصُ رَخِيصٌ.",
+    "english": "This shirt is cheap."
+   },
+   {
+    "arabic": "هَذَا الهَاتِفُ غَالٍ.",
+    "english": "This phone is expensive."
+   }
+  ],
+  "prerequisites": [
+   "lesson-010"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-012",
+  "worldId": "world-4",
+  "level": "intermediate",
+  "order": 12,
+  "title": "Places",
+  "description": "Learn 4 new words: School, Hospital, Restaurant, Mosque.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v045",
+   "v046",
+   "v047",
+   "v048"
+  ],
+  "explanation": "إِلَى means 'to' and فِي means 'in'. Use them with places: أَذْهَبُ إِلَى المَدْرَسَةِ.",
+  "examples": [
+   {
+    "arabic": "أَذْهَبُ إِلَى المَدْرَسَةِ.",
+    "english": "I go to school."
+   },
+   {
+    "arabic": "الطَّبِيبُ فِي المُسْتَشْفَى.",
+    "english": "The doctor is at the hospital."
+   },
+   {
+    "arabic": "هَذَا مَطْعَمٌ جَيِّدٌ.",
+    "english": "This is a good restaurant."
+   },
+   {
+    "arabic": "المَسْجِدُ قَرِيبٌ.",
+    "english": "The mosque is near."
+   }
+  ],
+  "prerequisites": [
+   "lesson-011"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-013",
+  "worldId": "world-4",
+  "level": "intermediate",
+  "order": 13,
+  "title": "Transportation",
+  "description": "Learn 4 new words: Car, Train, Bus, Plane.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v049",
+   "v050",
+   "v051",
+   "v052"
+  ],
+  "explanation": "Use أَرْكَبُ (I ride) with vehicles: أَرْكَبُ الحَافِلَةَ.",
+  "examples": [
+   {
+    "arabic": "عِنْدِي سَيَّارَةٌ جَدِيدَةٌ.",
+    "english": "I have a new car."
+   },
+   {
+    "arabic": "القِطَارُ سَرِيعٌ.",
+    "english": "The train is fast."
+   },
+   {
+    "arabic": "أَرْكَبُ الحَافِلَةَ إِلَى العَمَلِ.",
+    "english": "I take the bus to work."
+   },
+   {
+    "arabic": "الطَّائِرَةُ فِي السَّمَاءِ.",
+    "english": "The plane is in the sky."
+   }
+  ],
+  "prerequisites": [
+   "lesson-012"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-014",
+  "worldId": "world-4",
+  "level": "intermediate",
+  "order": 14,
+  "title": "Directions",
+  "description": "Learn 4 new words: Right, Left, In front of, Behind.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v053",
+   "v054",
+   "v055",
+   "v056"
+  ],
+  "explanation": "Directions are often given with the command form: اِنْعَطِفْ (turn).",
+  "examples": [
+   {
+    "arabic": "اِنْعَطِفْ يَمِينًا.",
+    "english": "Turn right."
+   },
+   {
+    "arabic": "اِنْعَطِفْ يَسَارًا.",
+    "english": "Turn left."
+   },
+   {
+    "arabic": "المَدْرَسَةُ أَمَامَ البَيْتِ.",
+    "english": "The school is in front of the house."
+   },
+   {
+    "arabic": "الحَدِيقَةُ خَلْفَ المَنْزِلِ.",
+    "english": "The garden is behind the house."
+   }
+  ],
+  "prerequisites": [
+   "lesson-013"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-015",
+  "worldId": "world-4",
+  "level": "intermediate",
+  "order": 15,
+  "title": "Time",
+  "description": "Learn 4 new words: Today, Tomorrow, Yesterday, Hour.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v057",
+   "v058",
+   "v059",
+   "v060"
+  ],
+  "explanation": "Time words such as اليَوْم, غَدًا and أَمْس anchor your sentences in the present, future or past.",
+  "examples": [
+   {
+    "arabic": "اليَوْمَ الجَوُّ جَمِيلٌ.",
+    "english": "Today the weather is nice."
+   },
+   {
+    "arabic": "أَرَاكَ غَدًا.",
+    "english": "I will see you tomorrow."
+   },
+   {
+    "arabic": "زُرْتُ جَدَّتِي أَمْسِ.",
+    "english": "I visited my grandmother yesterday."
+   },
+   {
+    "arabic": "السَّاعَةُ الآنَ الثَّالِثَةُ.",
+    "english": "It is three o'clock now."
+   }
+  ],
+  "prerequisites": [
+   "lesson-014"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-016",
+  "worldId": "world-5",
+  "level": "advanced",
+  "order": 16,
+  "title": "Present Tense Conversations",
+  "description": "Learn 4 new words: writes, reads, goes, eats.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v061",
+   "v062",
+   "v063",
+   "v064"
+  ],
+  "explanation": "Present-tense verbs start with ي for 'he' and ت for 'she'. The verb usually comes first in a sentence.",
+  "examples": [
+   {
+    "arabic": "هُوَ يَكْتُبُ رِسَالَةً.",
+    "english": "He writes a letter."
+   },
+   {
+    "arabic": "هِيَ تَقْرَأُ كِتَابًا.",
+    "english": "She reads a book."
+   },
+   {
+    "arabic": "يَذْهَبُ أَحْمَدُ إِلَى العَمَلِ.",
+    "english": "Ahmad goes to work."
+   },
+   {
+    "arabic": "الوَلَدُ يَأْكُلُ التُّفَّاحَ.",
+    "english": "The boy eats the apple."
+   }
+  ],
+  "prerequisites": [
+   "lesson-015"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-017",
+  "worldId": "world-6",
+  "level": "advanced",
+  "order": 17,
+  "title": "Past Tense",
+  "description": "Learn 4 new words: wrote, read, went, ate.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v065",
+   "v066",
+   "v067",
+   "v068"
+  ],
+  "explanation": "The past tense of 'he' is the base verb pattern: كَتَبَ (he wrote). Add ـتْ for 'she'.",
+  "examples": [
+   {
+    "arabic": "كَتَبَ الطَّالِبُ الدَّرْسَ.",
+    "english": "The student wrote the lesson."
+   },
+   {
+    "arabic": "قَرَأَتْ سَارَةُ القِصَّةَ.",
+    "english": "Sara read the story."
+   },
+   {
+    "arabic": "ذَهَبَ أَبِي إِلَى العَمَلِ أَمْسِ.",
+    "english": "My father went to work yesterday."
+   },
+   {
+    "arabic": "أَكَلْنَا الأَرُزَّ مَعَ الدَّجَاجِ.",
+    "english": "We ate rice with chicken."
+   }
+  ],
+  "prerequisites": [
+   "lesson-016"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ },
+ {
+  "id": "lesson-018",
+  "worldId": "world-6",
+  "level": "advanced",
+  "order": 18,
+  "title": "Formal Expressions",
+  "description": "Learn 4 new words: Please, go ahead, Excuse me, Please, Allow me.",
+  "objectives": [
+   "Recognise and read 4 new Arabic words",
+   "Understand the meaning of each word",
+   "Use the words in short sentences"
+  ],
+  "duration": 8,
+  "vocabIds": [
+   "v069",
+   "v070",
+   "v071",
+   "v072"
+  ],
+  "explanation": "Polite phrases such as مِنْ فَضْلِكَ make your Arabic sound respectful and natural in formal settings.",
+  "examples": [
+   {
+    "arabic": "تَفَضَّلْ بِالجُلُوسِ.",
+    "english": "Please, have a seat."
+   },
+   {
+    "arabic": "عَفْوًا، أَيْنَ المَكْتَبُ؟",
+    "english": "Excuse me, where is the office?"
+   },
+   {
+    "arabic": "مِنْ فَضْلِكَ، أَعْطِنِي المَاءَ.",
+    "english": "Please give me the water."
+   },
+   {
+    "arabic": "اِسْمَحْ لِي أَنْ أَتَحَدَّثَ.",
+    "english": "Allow me to speak."
+   }
+  ],
+  "prerequisites": [
+   "lesson-017"
+  ],
+  "xp": 50,
+  "minScore": 50,
+  "questionCount": 8
+ }
+]

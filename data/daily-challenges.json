@@ -1,0 +1,128 @@
+[
+ {
+  "id": "dc-01",
+  "title": "Finish a lesson",
+  "description": "Finish a lesson today to earn a bonus.",
+  "metric": "lessons",
+  "target": 1,
+  "xp": 30,
+  "link": "learning-path"
+ },
+ {
+  "id": "dc-02",
+  "title": "Learn 4 new words",
+  "description": "Learn 4 new words today to earn a bonus.",
+  "metric": "words",
+  "target": 4,
+  "xp": 25,
+  "link": "learning-path"
+ },
+ {
+  "id": "dc-03",
+  "title": "Earn 50 XP",
+  "description": "Earn 50 XP today to earn a bonus.",
+  "metric": "xp",
+  "target": 50,
+  "xp": 30,
+  "link": "learning-path"
+ },
+ {
+  "id": "dc-04",
+  "title": "Play a game",
+  "description": "Play a game today to earn a bonus.",
+  "metric": "games",
+  "target": 1,
+  "xp": 25,
+  "link": "games"
+ },
+ {
+  "id": "dc-05",
+  "title": "Finish two lessons",
+  "description": "Finish two lessons today to earn a bonus.",
+  "metric": "lessons",
+  "target": 2,
+  "xp": 50,
+  "link": "learning-path"
+ },
+ {
+  "id": "dc-06",
+  "title": "Earn 100 XP",
+  "description": "Earn 100 XP today to earn a bonus.",
+  "metric": "xp",
+  "target": 100,
+  "xp": 40,
+  "link": "learning-path"
+ },
+ {
+  "id": "dc-07",
+  "title": "Get a perfect score",
+  "description": "Get a perfect score today to earn a bonus.",
+  "metric": "perfect",
+  "target": 1,
+  "xp": 40,
+  "link": "learning-path"
+ },
+ {
+  "id": "dc-08",
+  "title": "Play two games",
+  "description": "Play two games today to earn a bonus.",
+  "metric": "games",
+  "target": 2,
+  "xp": 40,
+  "link": "games"
+ },
+ {
+  "id": "dc-09",
+  "title": "Learn 8 new words",
+  "description": "Learn 8 new words today to earn a bonus.",
+  "metric": "words",
+  "target": 8,
+  "xp": 40,
+  "link": "learning-path"
+ },
+ {
+  "id": "dc-10",
+  "title": "Earn 30 XP",
+  "description": "Earn 30 XP today to earn a bonus.",
+  "metric": "xp",
+  "target": 30,
+  "xp": 20,
+  "link": "games"
+ },
+ {
+  "id": "dc-11",
+  "title": "Review 5 words",
+  "description": "Review 5 words today to earn a bonus.",
+  "metric": "reviews",
+  "target": 5,
+  "xp": 30,
+  "link": "vocabulary"
+ },
+ {
+  "id": "dc-12",
+  "title": "Finish a lesson and a game",
+  "description": "Finish a lesson and a game today to earn a bonus.",
+  "metric": "games",
+  "target": 1,
+  "xp": 30,
+  "link": "games"
+ },
+ {
+  "id": "dc-13",
+  "title": "Review 10 words",
+  "description": "Review 10 words today to earn a bonus.",
+  "metric": "reviews",
+  "target": 10,
+  "xp": 40,
+  "link": "vocabulary"
+ },
+ {
+  "id": "dc-14",
+  "title": "Earn 150 XP",
+  "description": "Earn 150 XP today to earn a bonus.",
+  "metric": "xp",
+  "target": 150,
+  "xp": 50,
+  "link": "learning-path"
+ }
+]

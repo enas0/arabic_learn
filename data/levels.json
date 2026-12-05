@@ -1,0 +1,32 @@
+[
+ {
+  "id": "beginner",
+  "name": "Beginner",
+  "cefr": "A1",
+  "description": "Alphabet, greetings, numbers, colors, family and food.",
+  "worldIds": [
+   "world-1",
+   "world-2"
+  ]
+ },
+ {
+  "id": "intermediate",
+  "name": "Intermediate",
+  "cefr": "A2-B1",
+  "description": "Shopping, places, transportation, directions and time.",
+  "worldIds": [
+   "world-3",
+   "world-4"
+  ]
+ },
+ {
+  "id": "advanced",
+  "name": "Advanced",
+  "cefr": "B2+",
+  "description": "Verb tenses, formal expressions and more complex sentences.",
+  "worldIds": [
+   "world-5",
+   "world-6"
+  ]
+ }
+]
